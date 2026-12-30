@@ -87,7 +87,7 @@ export function calculerBareme(seance: SeanceInterne, reponse: SaisieDiagnostic)
       maximum: 20,
       acquis: faits.map((e) => e.nom),
       manques: nonFaits.map((e) => e.nom),
-      commentaire: `${faits.length} sur ${pluriel(indispensables.length, "examen")} indispensables, ${pluriel(inutiles.length, "examen")} sans apport ici.`,
+      commentaire: `Examens indispensables demandés : ${faits.length} sur ${indispensables.length}. Sans apport ici : ${inutiles.length}.`,
     },
     {
       critere: "conduite",
