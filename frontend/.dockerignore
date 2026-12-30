@@ -1,0 +1,17 @@
+node_modules
+.next
+.git
+.env*
+coverage
+playwright-report
+test-results
+tests
+**/*.test.ts
+**/*.test.tsx
+*.tsbuildinfo
+*.log
+*.pem
+*.key
+*.md
+Dockerfile
+.dockerignore

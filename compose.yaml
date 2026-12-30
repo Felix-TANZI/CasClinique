@@ -1,0 +1,29 @@
+name: casclinique
+
+services:
+  frontend:
+    build: ./frontend
+    image: casclinique-frontend
+    init: true
+    restart: unless-stopped
+    # Écoute locale seulement : en ligne, placer un serveur HTTPS devant.
+    ports: ["127.0.0.1:${PORT_HOTE:-3210}:3210"]
+    environment:
+      API_MODE: ${API_MODE:?simulation ou distante}
+      API_URL: ${API_URL:-}
+      SESSION_SECRET: ${SESSION_SECRET:?32 caractères au minimum}
+      # Doit être définie, mais peut rester vide si API_MODE=distante.
+      SIMULATION_MOT_DE_PASSE: ${SIMULATION_MOT_DE_PASSE?mot de passe des comptes de démonstration}
+      COOKIE_SECURISE: ${COOKIE_SECURISE:-true}
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,mode=1777,noexec,nosuid,nodev
+      - /app/.next/cache:size=64m,uid=1000,gid=1000,mode=0700,noexec,nosuid,nodev
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    pids_limit: 128
+    mem_limit: 512m
+    cpus: 1
+    logging:
+      driver: json-file
+      options: { max-size: 10m, max-file: "3" }
