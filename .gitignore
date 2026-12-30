@@ -5,6 +5,9 @@ docs/
 .idea/
 .vscode/
 *.pdf
+# Un seul fichier de présentation est publié
+*.md
+!/README.md
 
 # Dépendances et fichiers générés
 node_modules/
@@ -35,6 +38,5 @@ next-env.d.ts
 Thumbs.db
 
 # Fichiers créés par les outils
-AGENTS.md
 .eslintcache
 .vitest/
