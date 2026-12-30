@@ -267,6 +267,7 @@ export const FiltreCas = z.object({
   pathologie: z.string().optional(),
   difficulte: z.coerce.number().int().min(1).max(3).optional(),
   statut: StatutCas.optional(),
+  anonymise: z.literal("oui").optional(), // Écarte les cas dont un champ suspect reste à traiter.
   tri: z.enum(["modifie_le", "pathologie", "difficulte", "code"]).default("modifie_le"),
   ordre: z.enum(["asc", "desc"]).default("desc"),
   page: z.coerce.number().int().min(1).default(1),

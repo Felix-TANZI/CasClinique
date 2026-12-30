@@ -33,6 +33,7 @@ export function filtrerCas(etat: Etat, utilisateur: Utilisateur, filtre: FiltreC
       (!filtre.pathologie || c.pathologie === filtre.pathologie) &&
       (!filtre.difficulte || c.difficulte === filtre.difficulte) &&
       (!filtre.statut || c.statut === filtre.statut) &&
+      (!filtre.anonymise || c.champs_suspects_restants === 0) &&
       mots.every((mot) => texte.includes(mot))
     );
   });

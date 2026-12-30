@@ -80,7 +80,9 @@ function rendre<T extends z.ZodType>(schema: T, donnees: z.input<T>, statut = 20
 
 function exporter(c: Contexte, utilisateur: Utilisateur): ReponseSimulee {
   const { format } = parametres(c, FormatExport);
-  const cas = z.array(CasDetail).parse(filtrerCas(c.etat, utilisateur, parametres(c, FiltreCas)));
+  // Ni cas à l'anonymisation douteuse, ni extraits suspects : ils peuvent citer le texte d'origine.
+  const retenus = filtrerCas(c.etat, utilisateur, { ...parametres(c, FiltreCas), anonymise: "oui" });
+  const cas = z.array(CasDetail).parse(retenus).map((x) => ({ ...x, champs_suspects: [] }));
   const nom = `cas-cliniques-${dateIso(c.etat).slice(0, 10)}.${format}`;
   journaliser(c.etat, { acteur: utilisateur.identifiant, role: utilisateur.role, action: "export", cible: `${format}, ${cas.length} cas`, resultat: "succes" });
   return {

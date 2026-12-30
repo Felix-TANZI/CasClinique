@@ -508,6 +508,23 @@ describe("administration", () => {
     expect((await expert.lire("/exports", { format: "pdf" })).statut).toBe(422);
   });
 
+  it("n'exporte ni cas à l'anonymisation douteuse, ni extrait suspect", async () => {
+    const suspect = (traite: boolean) => [{ id: "s1", champ: "motif", extrait: "Nom en clair", raison: "Nom de personne possible", traite }];
+    const { client } = await banc(
+      donneesFactices([
+        casFactice({ id: "cas-1", code: "TST-001", champs_suspects: suspect(true) }),
+        casFactice({ id: "cas-2", code: "TST-002", statut: "a_verifier", champs_suspects: suspect(false), champs_suspects_restants: 1 }),
+      ]),
+    );
+    const expert = await client("expert.infectio");
+    const json = (await expert.lire("/exports", { format: "json" })).corps as CasDetail[];
+    expect(json.map((c) => c.code)).toEqual(["TST-001"]);
+    const csv = (await expert.lire("/exports", { format: "csv" })).corps;
+    expect(csv).not.toContain("TST-002");
+    expect(JSON.stringify(json) + csv).not.toContain("Nom en clair");
+    expect(((await expert.lire("/cases", { anonymise: "oui" })).corps as PageCas).total).toBe(1);
+  });
+
   it("journalise les actions sans donnée de patient", async () => {
     const { client } = await banc();
     const [admin, expert] = [await client("admin"), await client("expert.infectio")];
