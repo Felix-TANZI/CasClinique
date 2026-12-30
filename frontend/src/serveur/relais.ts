@@ -43,10 +43,15 @@ async function appelerDistante(requete: Requete): Promise<Reponse> {
     signal: AbortSignal.timeout(10_000),
   });
   const type = reponse.headers.get("content-type") ?? "";
+  const vide = reponse.status === 204;
+  if (!vide && !/^(application\/json|text\/csv)\s*(;|$)/i.test(type)) {
+    await reponse.body?.cancel();
+    return erreur(502, "reponse_invalide", "Le service a renvoyé une réponse inattendue.");
+  }
   const disposition = reponse.headers.get("content-disposition");
   return {
     statut: reponse.status,
-    corps: reponse.status === 204 ? null : type.includes("json") ? await reponse.json() : await reponse.text(),
+    corps: vide ? null : type.includes("json") ? await reponse.json() : await reponse.text(),
     entetes: { ...(type && { "Content-Type": type }), ...(disposition && { "Content-Disposition": disposition }) },
   };
 }
