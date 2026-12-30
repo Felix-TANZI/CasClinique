@@ -1,4 +1,4 @@
-import type { Competence, ErreurTypique, Palier, Role, Rubrique, StatutCas, StatutIncoherence } from "@/contrats";
+import type { Aide, Competence, ErreurTypique, Palier, Role, Rubrique, StatutCas, StatutIncoherence } from "@/contrats";
 
 export const COMPETENCES: Record<Competence, string> = {
   interrogatoire: "Interrogatoire",
@@ -44,6 +44,13 @@ export const ERREURS_TYPIQUES: Record<ErreurTypique, string> = {
 };
 export const ROLES: Record<Role, string> = { apprenant: "Apprenant", expert: "Expert", administrateur: "Administrateur" };
 export const DIFFICULTES = { 1: "Facile", 2: "Intermédiaire", 3: "Difficile" } as const;
+export const INDICES: Record<Aide["type"], string> = {
+  orientation: "Orientation",
+  focalisation: "Focalisation",
+  interpretation: "Interprétation",
+  explication: "Explication",
+};
+export const CONFIANCES = ["Faible", "Modérée", "Élevée", "Très élevée"] as const;
 
 const FUSEAU = "Africa/Douala";
 export const dateHeure = (iso: string) =>

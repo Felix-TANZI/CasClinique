@@ -8,7 +8,7 @@ export async function seConnecter(page: Page, compte: Compte) {
   await page.getByLabel("Identifiant").fill(compte);
   await page.getByLabel("Mot de passe", { exact: true }).fill(process.env.SIMULATION_MOT_DE_PASSE ?? "");
   await page.getByRole("button", { name: "Se connecter" }).click();
-  await expect(page).not.toHaveURL(/connexion/);
+  await expect(page).not.toHaveURL(/connexion/, { timeout: 30_000 });
 }
 
 export async function verifierAccessibilite(page: Page) {

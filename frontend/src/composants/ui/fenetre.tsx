@@ -7,10 +7,15 @@ import { BoutonIcone } from "./bouton";
 // Fenêtre modale native : focus retenu et fermeture par Échap fournis par le navigateur.
 export function Fenetre({ ouverte, fermer, titre, children, pied }: { ouverte: boolean; fermer: () => void; titre: string; children: ReactNode; pied?: ReactNode }) {
   const ref = useRef<HTMLDialogElement>(null);
+  const contenu = useRef<HTMLDivElement>(null);
   const id = useId();
   useEffect(() => {
     const fenetre = ref.current;
-    if (ouverte && !fenetre?.open) fenetre?.showModal();
+    if (ouverte && !fenetre?.open) {
+      fenetre?.showModal();
+      // Le premier champ, sinon le contenu : jamais le bouton de fermeture.
+      (contenu.current?.querySelector<HTMLElement>("input, select, textarea") ?? contenu.current)?.focus();
+    }
     if (!ouverte && fenetre?.open) fenetre.close();
   }, [ouverte]);
   return (
@@ -28,7 +33,7 @@ export function Fenetre({ ouverte, fermer, titre, children, pied }: { ouverte: b
             </h2>
             <BoutonIcone libelle="Fermer" icone={X} cote="basGauche" onClick={fermer} />
           </header>
-          <div className="max-h-[70vh] overflow-y-auto p-4">{children}</div>
+          <div ref={contenu} tabIndex={-1} className="relative max-h-[70vh] overflow-y-auto p-4 outline-none">{children}</div>
           {pied && <footer className="flex justify-end gap-2 border-t border-filet px-4 py-2.5">{pied}</footer>}
         </>
       )}

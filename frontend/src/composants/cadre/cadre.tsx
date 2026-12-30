@@ -74,7 +74,7 @@ export function Cadre({ utilisateur, children }: { utilisateur: Utilisateur; chi
             {entrees.map(({ href, libelle, icone: Icone, aussi }) => {
               const actif = chemin === href || (!!aussi && chemin.startsWith(aussi));
               return (
-                <li key={href} className="max-md:flex-1">
+                <li key={href} className="max-md:flex-1 max-md:[&>span]:w-full">
                   <Infobulle texte={libelle} cote="droite">
                     <Link
                       href={href}
@@ -93,7 +93,7 @@ export function Cadre({ utilisateur, children }: { utilisateur: Utilisateur; chi
             })}
           </ul>
         </nav>
-        <main id="contenu" tabIndex={-1} className="min-h-0 min-w-0 flex-1 overflow-y-auto p-3 outline-none md:p-4">
+        <main id="contenu" tabIndex={-1} className="relative min-h-0 min-w-0 flex-1 overflow-y-auto p-3 outline-none md:p-4">
           {children}
         </main>
       </div>
