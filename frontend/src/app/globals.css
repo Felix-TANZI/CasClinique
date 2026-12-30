@@ -1,0 +1,88 @@
+@import "tailwindcss";
+@import "@fontsource-variable/atkinson-hyperlegible-next";
+
+/* Palette fermée : blanc, bleu, rouge. Le bleu agit et soutient, le rouge alerte et contredit. */
+@theme {
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+  --color-fond: #f4f7fc;
+  --color-filet: #d5ddeb;
+  --color-bord: #7486a8;
+  --color-encre: #14213d;
+  --color-encre-2: #51607d;
+  --color-bleu: #1d4fb8;
+  --color-bleu-fonce: #12357f;
+  --color-bleu-moyen: #8fb0ea;
+  --color-bleu-pale: #e6eefc;
+  --color-rouge: #c4122f;
+  --color-rouge-fonce: #8f0c22;
+  --color-rouge-pale: #fdebee;
+
+  --font-sans: "Atkinson Hyperlegible Next Variable", system-ui, sans-serif;
+
+  --text-*: initial;
+  --text-petit: 0.75rem;
+  --text-petit--line-height: 1rem;
+  --text-base: 0.875rem;
+  --text-base--line-height: 1.25rem;
+  --text-moyen: 1rem;
+  --text-moyen--line-height: 1.375rem;
+  --text-titre: 1.125rem;
+  --text-titre--line-height: 1.5rem;
+  --text-chiffre: 1.5rem;
+  --text-chiffre--line-height: 1.75rem;
+
+  --radius-*: initial;
+  --radius-commande: 6px;
+  --radius-panneau: 8px;
+  --radius-full: 9999px;
+  --shadow-*: initial;
+  --shadow-flottant: 0 8px 24px rgb(20 33 61 / 0.18);
+}
+
+@layer base {
+  html,
+  body {
+    height: 100%;
+  }
+  body {
+    @apply bg-fond text-encre font-sans text-base antialiased;
+    font-variant-numeric: tabular-nums;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-bleu);
+    outline-offset: 2px;
+  }
+  button:not(:disabled),
+  select,
+  summary {
+    cursor: pointer;
+  }
+  /* Évite l'agrandissement automatique d'iOS dans les champs. */
+  @media (pointer: coarse) {
+    input,
+    textarea,
+    select {
+      font-size: 1rem;
+    }
+  }
+}
+
+/* Hauteur d'une commande : 32 px, 44 px au toucher. */
+@utility commande {
+  height: 2rem;
+  @media (pointer: coarse) {
+    height: 2.75rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

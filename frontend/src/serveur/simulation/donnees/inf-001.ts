@@ -1,0 +1,128 @@
+import { constante, constantesVitales, construireCas, maladie, symptome, traitement } from "./outils";
+
+export const cas = construireCas({
+  code: "INF-001",
+  statut: "valide",
+  specialite_id: "infectiologie",
+  pathologie: "Paludisme simple",
+  difficulte: 1,
+  dossier: {
+    motif: "Fièvre et frissons depuis 2 jours",
+    donnees_personnelles: {
+      age: "20-29 ans",
+      sexe: "Féminin",
+      etat_civil: null,
+      profession: null,
+      nombre_enfants: null,
+      groupe_sanguin: null,
+    },
+    symptomes: [
+      symptome("Fièvre", "générale", "il y a 2 jours", "par accès, surtout le soir", "quelques heures", "persistante", "aucune", "modéré"),
+      symptome("Frissons puis sueurs", "général", "il y a 2 jours", "à chaque accès", "30 à 60 min", "stable", "aucune", "modéré"),
+      symptome("Céphalées", "diffuses", "il y a 2 jours", "continues", "2 jours", "stable", "aucune", "modéré"),
+      symptome("Courbatures", "membres, dos", "il y a 2 jours", "continues", "2 jours", "stable", "aucune", "léger"),
+      symptome("Nausées, sans vomissement", "abdomen", "il y a 1 jour", "intermittentes", "1 jour", "stable", "repas", "léger"),
+    ],
+    antecedents_familiaux: null,
+    antecedents_medicaux: {
+      allergies: [],
+      maladies: [
+        maladie("Accès palustre", "il y a plus d'un an", "Pas de traitement antipaludique dans les 2 derniers mois"),
+      ],
+      chirurgies: [],
+      obstetricaux: null,
+    },
+    traitements_en_cours: [traitement("Paracétamol", null, "Pris à la maison")],
+    mode_de_vie: {
+      qualite_eau: "Eau de forage",
+      moustiquaire: "Possédée mais utilisée irrégulièrement",
+      animal_compagnie: null,
+      voyages: [{ lieu: "Pas de voyage récent ; réside en zone de transmission", frequence: null, duree: null }],
+      activites_physiques: [],
+      addictions: [],
+    },
+    constantes: [
+      ...constantesVitales("38,9", "98", "112/70", "18", "98"),
+      constante("Conscience", "normale"),
+      constante("Poids", "58", "kg"),
+    ],
+    examen_physique: [
+      { nom: "État général", resultat: "Fatiguée, s'assoit, marche et boit seule" },
+      { nom: "Neurologique", resultat: "Conscience normale, nuque souple" },
+      { nom: "Conjonctives, peau", resultat: "Pas d'ictère, pas de pâleur marquée, pas de saignement ni d'éruption" },
+      { nom: "Abdomen", resultat: "Souple, indolore, pas de grosse rate" },
+      { nom: "Poumons", resultat: "Auscultation normale" },
+    ],
+  },
+  examens: [
+    { nom: "Test de diagnostic rapide du paludisme (HRP2)", resultat: "Positif", anatomie: "sang", pertinence: "indispensable", appui: ["S1", "S2"] },
+    { nom: "Goutte épaisse et frottis", resultat: "P. falciparum, parasitémie 0,3 %", anatomie: "sang", pertinence: "pertinent", appui: ["S1"] },
+    { nom: "Hémoglobine", resultat: "12,1 g/dL", anatomie: "sang", pertinence: "pertinent", appui: ["S1"] },
+    { nom: "Test de grossesse", resultat: "Négatif", anatomie: "urines", pertinence: "pertinent", appui: ["S2"] },
+    { nom: "Sérodiagnostic de Widal", resultat: null, anatomie: "sang", pertinence: "inutile", appui: ["S3"] },
+    { nom: "Radiographie du thorax", resultat: null, anatomie: "thorax", pertinence: "inutile", appui: [] },
+  ],
+  solution: {
+    diagnostic: { texte: "Paludisme simple à Plasmodium falciparum", appui: [] },
+    differentiels: { noms: ["Paludisme grave", "Fièvre typhoïde", "Dengue", "Grippe"], appui: [] },
+    indices: [
+      { libelle: "TDR et frottis positifs", poids: [3, 1, -1, -1, -1], appui: ["S1"] },
+      { libelle: "Fièvre, frissons, sueurs, céphalées, courbatures", poids: [2, 1, 1, 2, 2], appui: ["S1", "S3", "S4", "S5"] },
+      { libelle: "Aucun signe de gravité, boit et marche", poids: [2, -3, 0, 0, 0], appui: ["S1", "S2"] },
+      { libelle: "Début il y a 2 jours seulement", poids: [1, 0, -2, 1, 1], appui: ["S3"] },
+      { libelle: "Ni toux ni mal de gorge", poids: [0, 0, 0, 0, -2], appui: ["S5"] },
+      { libelle: "Ni éruption ni douleur derrière les yeux", poids: [0, 0, 0, -1, 0], appui: ["S4"] },
+    ],
+    signes_gravite: {
+      liste: [
+        "Trouble de la conscience",
+        "Plus de 2 convulsions en 24 h",
+        "Prostration",
+        "Détresse respiratoire",
+        "Choc",
+        "Ictère",
+        "Urines rouge foncé",
+        "Saignement anormal",
+        "Oligurie",
+      ],
+      appui: ["S1"],
+    },
+    conduite: [
+      { texte: "Traiter en ambulatoire par une combinaison à base d'artémisinine par voie orale pendant 3 jours.", appui: ["S1", "S2"] },
+      { texte: "Exemple à 58 kg : artéméther/luméfantrine 80/480 mg, 1 comprimé 2 fois par jour pendant 3 jours ; ou artésunate/amodiaquine 100/270 mg, 2 comprimés une fois par jour pendant 3 jours. Suivre le protocole national.", appui: ["S1"] },
+      { texte: "Traiter la fièvre par paracétamol.", appui: ["S1"] },
+      { texte: "Expliquer les signes qui imposent de revenir aussitôt ; si des vomissements empêchent la voie orale, traiter comme une forme grave.", appui: ["S1"] },
+      { texte: "Conseiller l'usage régulier de la moustiquaire imprégnée.", appui: ["S2"] },
+    ],
+    explication: {
+      texte:
+        "Fièvre récente en zone d'endémie : le paludisme s'évoque d'emblée et se confirme par un test. L'étape décisive est ensuite de vérifier qu'aucun critère de gravité n'est présent, car une forme simple peut vite devenir grave. Ici, tous les signes de gravité recherchés sont négatifs. Piège : un test HRP2 peut rester positif jusqu'à 42 jours après un traitement ; l'absence de traitement récent rend ici le résultat interprétable.",
+      appui: ["S1"],
+    },
+    aides: [
+      "Où vit la patiente et comment se protège-t-elle la nuit ?",
+      "Devant toute fièvre dans cette zone, un test simple doit être fait avant de traiter.",
+      "Le test est positif et il n'y a pas eu de traitement récent. Cherchez maintenant, un par un, les signes de gravité.",
+      "Le diagnostic retenu est un paludisme simple (non compliqué) à Plasmodium falciparum. L'infection est confirmée ; la patiente est consciente, boit, marche, sans ictère, saignement ni détresse respiratoire. Cela décide à la fois de la forme et du lieu de traitement.",
+    ],
+    sources: ["S1", "S2", "S3", "S4", "S5"],
+  },
+  historique: [
+    { date: "2026-12-07T08:30:00.000Z", auteur: "Équipe pédagogique", action: "creation", commentaire: "Cas fictif rédigé pour la démonstration." },
+    { date: "2026-12-14T10:15:00.000Z", auteur: "Expert de démonstration", action: "validation", commentaire: "Validation simulée : relecture médicale à faire avant diffusion." },
+  ],
+  conduites_leurres: [
+    "Traiter la fièvre par un antipaludique sans faire de test de confirmation.",
+    "Hospitaliser d'emblée pour un traitement injectable.",
+    "Demander un sérodiagnostic de Widal avant de choisir le traitement.",
+    "Attendre une radiographie du thorax avant de traiter.",
+  ],
+  synonymes_diagnostic: [
+    "Paludisme simple",
+    "Paludisme non compliqué",
+    "Paludisme simple (non compliqué) à Plasmodium falciparum",
+    "Paludisme simple à P. falciparum",
+    "Accès palustre simple",
+    "Malaria non compliquée",
+  ],
+});
