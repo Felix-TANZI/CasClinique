@@ -3,6 +3,7 @@ import type { NextConfig } from "next";
 const configuration: NextConfig = {
   output: "standalone",
   poweredByHeader: false,
+  devIndicators: false, // Le badge de développement couvre la navigation sur mobile.
   reactStrictMode: true,
   images: { unoptimized: true },
   turbopack: { root: __dirname },

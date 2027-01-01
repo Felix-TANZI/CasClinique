@@ -1,0 +1,5425 @@
+{
+ "specialites": [
+  {
+   "id": "infectiologie",
+   "nom": "Infectiologie",
+   "pathologies": [
+    "Paludisme simple",
+    "Fièvre typhoïde",
+    "Paludisme grave"
+   ],
+   "active": true
+  },
+  {
+   "id": "cardiologie",
+   "nom": "Cardiologie",
+   "pathologies": [
+    "Syndrome coronarien aigu",
+    "Insuffisance cardiaque",
+    "Urgence hypertensive"
+   ],
+   "active": true
+  }
+ ],
+ "diagnostics": [
+  "AVC ischémique",
+  "Bronchopneumopathie chronique obstructive (BPCO)",
+  "Cirrhose décompensée",
+  "Crise convulsive fébrile au cours d'un paludisme simple",
+  "Crise hypertensive simple",
+  "Dengue",
+  "Dissection aortique",
+  "Embolie pulmonaire",
+  "Encéphalopathie hypertensive",
+  "Fièvre typhoïde",
+  "Fièvre typhoïde non compliquée",
+  "Grippe",
+  "Hémorragie intracérébrale",
+  "Hémorragie sous-arachnoïdienne",
+  "Hypoglycémie isolée d'une autre cause",
+  "Insuffisance cardiaque à fraction d'éjection réduite",
+  "Leptospirose",
+  "Méningite bactérienne",
+  "Paludisme",
+  "Paludisme grave",
+  "Paludisme grave à Plasmodium falciparum, forme neurologique",
+  "Paludisme simple à Plasmodium falciparum",
+  "Péricardite aiguë",
+  "Sepsis bactérien",
+  "Sepsis d'autre origine",
+  "Syndrome coronarien aigu avec sus-décalage du segment ST",
+  "Syndrome néphrotique"
+ ],
+ "sources": [
+  {
+   "titre": "Guide clinique et thérapeutique : Paludisme",
+   "organisme": "MSF",
+   "annee": "mise à jour juin 2026",
+   "lien": "https://medicalguidelines.msf.org/fr/viewport/CG/francais/paludisme-16689755.html"
+  },
+  {
+   "titre": "WHO guidelines for malaria (version du 30 novembre 2024)",
+   "organisme": "OMS",
+   "annee": "2024",
+   "lien": "https://www.who.int/publications/i/item/guidelines-for-malaria"
+  },
+  {
+   "titre": "Guide clinique et thérapeutique : Fièvres entériques (typhoïde et paratyphoïde)",
+   "organisme": "MSF",
+   "annee": "mars 2024",
+   "lien": "https://medicalguidelines.msf.org/fr/viewport/CG/francais/fievres-enteriques-typhoide-et-paratyphoide-16689925.html"
+  },
+  {
+   "titre": "Dengue and severe dengue",
+   "organisme": "OMS",
+   "annee": "août 2025",
+   "lien": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+  },
+  {
+   "titre": "Influenza (seasonal)",
+   "organisme": "OMS",
+   "annee": "février 2025",
+   "lien": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)"
+  },
+  {
+   "titre": "Leptospirose",
+   "organisme": "Manuel MSD",
+   "annee": "janvier 2025",
+   "lien": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/spirochètes/leptospirose"
+  },
+  {
+   "titre": "Typhoid",
+   "organisme": "OMS",
+   "annee": "mars 2023",
+   "lien": "https://www.who.int/news-room/fact-sheets/detail/typhoid"
+  },
+  {
+   "titre": "Guide clinique et thérapeutique : Méningite bactérienne",
+   "organisme": "MSF",
+   "annee": "date non relevée",
+   "lien": "https://medicalguidelines.msf.org/fr/viewport/CG/francais/meningite-bacterienne-16689902.html"
+  },
+  {
+   "titre": "Médicaments essentiels : Artésunate injectable",
+   "organisme": "MSF",
+   "annee": "juin 2025",
+   "lien": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/artesunate-injectable-16686647.html"
+  },
+  {
+   "titre": "2023 ESC Guidelines for the management of acute coronary syndromes",
+   "organisme": "ESC",
+   "annee": "2023",
+   "lien": "https://doi.org/10.1093/eurheartj/ehad191"
+  },
+  {
+   "titre": "Péricardite",
+   "organisme": "Manuel MSD",
+   "annee": "avril 2026",
+   "lien": "https://www.msdmanuals.com/fr/professional/troubles-cardiovasculaires/myocardite-et-péricardite/péricardite"
+  },
+  {
+   "titre": "Dissection aortique",
+   "organisme": "Manuel MSD",
+   "annee": "décembre 2024",
+   "lien": "https://www.msdmanuals.com/fr/professional/troubles-cardiovasculaires/maladies-de-l-aorte-et-de-ses-branches/dissection-aortique"
+  },
+  {
+   "titre": "Embolie pulmonaire",
+   "organisme": "Manuel MSD",
+   "annee": "novembre 2024",
+   "lien": "https://www.msdmanuals.com/fr/professional/troubles-pulmonaires/embolie-pulmonaire/embolie-pulmonaire"
+  },
+  {
+   "titre": "2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure",
+   "organisme": "ESC",
+   "annee": "2021",
+   "lien": "https://www.heartfailurematters.org/wp-content/uploads/2022/05/ESC-Heart-Failure-Guidelines-2021.pdf"
+  },
+  {
+   "titre": "Clinical guidelines: Chronic heart failure",
+   "organisme": "MSF",
+   "annee": "date non relevée",
+   "lien": "https://medicalguidelines.msf.org/en/viewport/CG/english/chronic-heart-failure-35654120.html"
+  },
+  {
+   "titre": "Revue générale des syndromes néphrotiques",
+   "organisme": "Manuel MSD",
+   "annee": "avril 2025",
+   "lien": "https://www.msdmanuals.com/fr/professional/néphrologie/maladies-glomérulaires/revue-générale-des-syndromes-néphrotiques"
+  },
+  {
+   "titre": "Bronchopneumopathie chronique obstructive (BPCO)",
+   "organisme": "Manuel MSD",
+   "annee": "mai 2024",
+   "lien": "https://www.msdmanuals.com/fr/professional/pneumologie/bronchopneumopathie-chronique-obstructive-bpco-et-troubles-apparentés/bronchopneumopathie-chronique-obstructive-bpco"
+  },
+  {
+   "titre": "Cirrhose",
+   "organisme": "Manuel MSD",
+   "annee": "mars 2026",
+   "lien": "https://www.msdmanuals.com/fr/professional/troubles-hépatiques-et-biliaires/fibrose-et-cirrhose/cirrhose"
+  },
+  {
+   "titre": "Clinical guidelines: Acute heart failure (acute pulmonary oedema)",
+   "organisme": "MSF",
+   "annee": "avril 2021",
+   "lien": "https://medicalguidelines.msf.org/en/viewport/CG/english/acute-heart-failure-acute-pulmonary-oedema-35654125.html"
+  },
+  {
+   "titre": "Urgences hypertensives",
+   "organisme": "Manuel MSD",
+   "annee": "février 2025",
+   "lien": "https://www.msdmanuals.com/fr/professional/cardiologie/hypertension-artérielle/urgences-hypertensives"
+  },
+  {
+   "titre": "ESC Council on hypertension position document on the management of hypertensive emergencies",
+   "organisme": "ESC",
+   "annee": "2019",
+   "lien": "https://www.eshonline.org/esh-content/uploads/2019/07/3.-ESC-Council-on-hypertension-position-document-on-the-management-of-hypertensive-emergencies.pdf"
+  },
+  {
+   "titre": "Guide clinique et thérapeutique : Hypertension artérielle essentielle de l'adulte",
+   "organisme": "MSF",
+   "annee": "date non relevée",
+   "lien": "https://medicalguidelines.msf.org/fr/viewport/CG/francais/hypertension-arterielle-essentielle-de-l-adulte-hta-18484733.html"
+  },
+  {
+   "titre": "Accident vasculaire cérébral ischémique",
+   "organisme": "Manuel MSD",
+   "annee": "juin 2025",
+   "lien": "https://www.msdmanuals.com/fr/professional/troubles-neurologiques/accident-vasculaire-cérébral/accident-vasculaire-cérébral-ischémique"
+  },
+  {
+   "titre": "Hémorragie intracérébrale",
+   "organisme": "Manuel MSD",
+   "annee": "juin 2025",
+   "lien": "https://www.msdmanuals.com/fr/professional/troubles-neurologiques/accident-vasculaire-cérébral/hémorragie-intracérébrale"
+  },
+  {
+   "titre": "Hémorragie sous-arachnoïdienne",
+   "organisme": "Manuel MSD",
+   "annee": "juin 2025",
+   "lien": "https://www.msdmanuals.com/fr/professional/troubles-neurologiques/accident-vasculaire-cérébral/hémorragie-sous-arachnoïdienne"
+  }
+ ],
+ "cas": [
+  {
+   "id": "cas-inf-001",
+   "code": "INF-001",
+   "fictif": true,
+   "statut": "valide",
+   "specialite_id": "infectiologie",
+   "pathologie": "Paludisme simple",
+   "difficulte": 1,
+   "motif": "Fièvre et frissons depuis 2 jours",
+   "champs_suspects_restants": 0,
+   "rubriques_manquantes": [
+    "antecedents_familiaux"
+   ],
+   "modifie_le": "2026-12-14T10:15:00.000Z",
+   "version": 2,
+   "contenu": {
+    "motif": "Fièvre et frissons depuis 2 jours",
+    "donnees_personnelles": {
+     "age": "20-29 ans",
+     "sexe": "Féminin",
+     "etat_civil": null,
+     "profession": null,
+     "nombre_enfants": null,
+     "groupe_sanguin": null
+    },
+    "symptomes": [
+     {
+      "nom": "Fièvre",
+      "localisation": "générale",
+      "debut": "il y a 2 jours",
+      "frequence": "par accès, surtout le soir",
+      "duree": "quelques heures",
+      "evolution": "persistante",
+      "activite_declenchante": "aucune",
+      "degre": "modéré"
+     },
+     {
+      "nom": "Frissons puis sueurs",
+      "localisation": "général",
+      "debut": "il y a 2 jours",
+      "frequence": "à chaque accès",
+      "duree": "30 à 60 min",
+      "evolution": "stable",
+      "activite_declenchante": "aucune",
+      "degre": "modéré"
+     },
+     {
+      "nom": "Céphalées",
+      "localisation": "diffuses",
+      "debut": "il y a 2 jours",
+      "frequence": "continues",
+      "duree": "2 jours",
+      "evolution": "stable",
+      "activite_declenchante": "aucune",
+      "degre": "modéré"
+     },
+     {
+      "nom": "Courbatures",
+      "localisation": "membres, dos",
+      "debut": "il y a 2 jours",
+      "frequence": "continues",
+      "duree": "2 jours",
+      "evolution": "stable",
+      "activite_declenchante": "aucune",
+      "degre": "léger"
+     },
+     {
+      "nom": "Nausées, sans vomissement",
+      "localisation": "abdomen",
+      "debut": "il y a 1 jour",
+      "frequence": "intermittentes",
+      "duree": "1 jour",
+      "evolution": "stable",
+      "activite_declenchante": "repas",
+      "degre": "léger"
+     }
+    ],
+    "antecedents_familiaux": null,
+    "antecedents_medicaux": {
+     "allergies": [],
+     "maladies": [
+      {
+       "nom": "Accès palustre",
+       "periode": "il y a plus d'un an",
+       "observation": "Pas de traitement antipaludique dans les 2 derniers mois",
+       "traitement": null,
+       "traitement_duree": null,
+       "traitement_posologie": null
+      }
+     ],
+     "chirurgies": [],
+     "obstetricaux": null
+    },
+    "traitements_en_cours": [
+     {
+      "nom": "Paracétamol",
+      "mode_transmission": null,
+      "debut": null,
+      "observation": "Pris à la maison",
+      "efficacite": null
+     }
+    ],
+    "mode_de_vie": {
+     "qualite_eau": "Eau de forage",
+     "moustiquaire": "Possédée mais utilisée irrégulièrement",
+     "animal_compagnie": null,
+     "voyages": [
+      {
+       "lieu": "Pas de voyage récent ; réside en zone de transmission",
+       "frequence": null,
+       "duree": null
+      }
+     ],
+     "activites_physiques": [],
+     "addictions": []
+    },
+    "constantes": [
+     {
+      "nom": "Température",
+      "valeur": "38,9",
+      "unite": "°C"
+     },
+     {
+      "nom": "Fréquence cardiaque",
+      "valeur": "98",
+      "unite": "/min"
+     },
+     {
+      "nom": "Tension artérielle",
+      "valeur": "112/70",
+      "unite": "mmHg"
+     },
+     {
+      "nom": "Fréquence respiratoire",
+      "valeur": "18",
+      "unite": "/min"
+     },
+     {
+      "nom": "SpO2",
+      "valeur": "98",
+      "unite": "%"
+     },
+     {
+      "nom": "Conscience",
+      "valeur": "normale",
+      "unite": null
+     },
+     {
+      "nom": "Poids",
+      "valeur": "58",
+      "unite": "kg"
+     }
+    ],
+    "examen_physique": [
+     {
+      "nom": "État général",
+      "resultat": "Fatiguée, s'assoit, marche et boit seule"
+     },
+     {
+      "nom": "Neurologique",
+      "resultat": "Conscience normale, nuque souple"
+     },
+     {
+      "nom": "Conjonctives, peau",
+      "resultat": "Pas d'ictère, pas de pâleur marquée, pas de saignement ni d'éruption"
+     },
+     {
+      "nom": "Abdomen",
+      "resultat": "Souple, indolore, pas de grosse rate"
+     },
+     {
+      "nom": "Poumons",
+      "resultat": "Auscultation normale"
+     }
+    ],
+    "examens_complementaires": [
+     {
+      "id": "inf-001-examen-1",
+      "nom": "Test de diagnostic rapide du paludisme (HRP2)",
+      "resultat": "Positif",
+      "anatomie": "sang",
+      "pertinence": "indispensable"
+     },
+     {
+      "id": "inf-001-examen-2",
+      "nom": "Goutte épaisse et frottis",
+      "resultat": "P. falciparum, parasitémie 0,3 %",
+      "anatomie": "sang",
+      "pertinence": "pertinent"
+     },
+     {
+      "id": "inf-001-examen-3",
+      "nom": "Hémoglobine",
+      "resultat": "12,1 g/dL",
+      "anatomie": "sang",
+      "pertinence": "pertinent"
+     },
+     {
+      "id": "inf-001-examen-4",
+      "nom": "Test de grossesse",
+      "resultat": "Négatif",
+      "anatomie": "urines",
+      "pertinence": "pertinent"
+     },
+     {
+      "id": "inf-001-examen-5",
+      "nom": "Sérodiagnostic de Widal",
+      "resultat": null,
+      "anatomie": "sang",
+      "pertinence": "inutile"
+     },
+     {
+      "id": "inf-001-examen-6",
+      "nom": "Radiographie du thorax",
+      "resultat": null,
+      "anatomie": "thorax",
+      "pertinence": "inutile"
+     }
+    ],
+    "solution": {
+     "diagnostic": "Paludisme simple à Plasmodium falciparum",
+     "differentiels": [
+      "Paludisme grave",
+      "Fièvre typhoïde",
+      "Dengue",
+      "Grippe"
+     ],
+     "indices_cles": [
+      {
+       "id": "inf-001-indice-1",
+       "libelle": "TDR et frottis positifs",
+       "poids": [
+        {
+         "hypothese": "Paludisme simple à Plasmodium falciparum",
+         "valeur": 3
+        },
+        {
+         "hypothese": "Paludisme grave",
+         "valeur": 1
+        },
+        {
+         "hypothese": "Fièvre typhoïde",
+         "valeur": -1
+        },
+        {
+         "hypothese": "Dengue",
+         "valeur": -1
+        },
+        {
+         "hypothese": "Grippe",
+         "valeur": -1
+        }
+       ]
+      },
+      {
+       "id": "inf-001-indice-2",
+       "libelle": "Fièvre, frissons, sueurs, céphalées, courbatures",
+       "poids": [
+        {
+         "hypothese": "Paludisme simple à Plasmodium falciparum",
+         "valeur": 2
+        },
+        {
+         "hypothese": "Paludisme grave",
+         "valeur": 1
+        },
+        {
+         "hypothese": "Fièvre typhoïde",
+         "valeur": 1
+        },
+        {
+         "hypothese": "Dengue",
+         "valeur": 2
+        },
+        {
+         "hypothese": "Grippe",
+         "valeur": 2
+        }
+       ]
+      },
+      {
+       "id": "inf-001-indice-3",
+       "libelle": "Aucun signe de gravité, boit et marche",
+       "poids": [
+        {
+         "hypothese": "Paludisme simple à Plasmodium falciparum",
+         "valeur": 2
+        },
+        {
+         "hypothese": "Paludisme grave",
+         "valeur": -3
+        },
+        {
+         "hypothese": "Fièvre typhoïde",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Dengue",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Grippe",
+         "valeur": 0
+        }
+       ]
+      },
+      {
+       "id": "inf-001-indice-4",
+       "libelle": "Début il y a 2 jours seulement",
+       "poids": [
+        {
+         "hypothese": "Paludisme simple à Plasmodium falciparum",
+         "valeur": 1
+        },
+        {
+         "hypothese": "Paludisme grave",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Fièvre typhoïde",
+         "valeur": -2
+        },
+        {
+         "hypothese": "Dengue",
+         "valeur": 1
+        },
+        {
+         "hypothese": "Grippe",
+         "valeur": 1
+        }
+       ]
+      },
+      {
+       "id": "inf-001-indice-5",
+       "libelle": "Ni toux ni mal de gorge",
+       "poids": [
+        {
+         "hypothese": "Paludisme simple à Plasmodium falciparum",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Paludisme grave",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Fièvre typhoïde",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Dengue",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Grippe",
+         "valeur": -2
+        }
+       ]
+      },
+      {
+       "id": "inf-001-indice-6",
+       "libelle": "Ni éruption ni douleur derrière les yeux",
+       "poids": [
+        {
+         "hypothese": "Paludisme simple à Plasmodium falciparum",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Paludisme grave",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Fièvre typhoïde",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Dengue",
+         "valeur": -1
+        },
+        {
+         "hypothese": "Grippe",
+         "valeur": 0
+        }
+       ]
+      }
+     ],
+     "signes_gravite": [
+      "Trouble de la conscience",
+      "Plus de 2 convulsions en 24 h",
+      "Prostration",
+      "Détresse respiratoire",
+      "Choc",
+      "Ictère",
+      "Urines rouge foncé",
+      "Saignement anormal",
+      "Oligurie"
+     ],
+     "conduite_a_tenir": [
+      "Traiter en ambulatoire par une combinaison à base d'artémisinine par voie orale pendant 3 jours.",
+      "Exemple à 58 kg : artéméther/luméfantrine 80/480 mg, 1 comprimé 2 fois par jour pendant 3 jours ; ou artésunate/amodiaquine 100/270 mg, 2 comprimés une fois par jour pendant 3 jours. Suivre le protocole national.",
+      "Traiter la fièvre par paracétamol.",
+      "Expliquer les signes qui imposent de revenir aussitôt ; si des vomissements empêchent la voie orale, traiter comme une forme grave.",
+      "Conseiller l'usage régulier de la moustiquaire imprégnée."
+     ],
+     "explication": "Fièvre récente en zone d'endémie : le paludisme s'évoque d'emblée et se confirme par un test. L'étape décisive est ensuite de vérifier qu'aucun critère de gravité n'est présent, car une forme simple peut vite devenir grave. Ici, tous les signes de gravité recherchés sont négatifs. Piège : un test HRP2 peut rester positif jusqu'à 42 jours après un traitement ; l'absence de traitement récent rend ici le résultat interprétable.",
+     "sources": [
+      {
+       "titre": "Guide clinique et thérapeutique : Paludisme",
+       "organisme": "MSF",
+       "annee": "mise à jour juin 2026",
+       "lien": "https://medicalguidelines.msf.org/fr/viewport/CG/francais/paludisme-16689755.html"
+      },
+      {
+       "titre": "WHO guidelines for malaria (version du 30 novembre 2024)",
+       "organisme": "OMS",
+       "annee": "2024",
+       "lien": "https://www.who.int/publications/i/item/guidelines-for-malaria"
+      },
+      {
+       "titre": "Guide clinique et thérapeutique : Fièvres entériques (typhoïde et paratyphoïde)",
+       "organisme": "MSF",
+       "annee": "mars 2024",
+       "lien": "https://medicalguidelines.msf.org/fr/viewport/CG/francais/fievres-enteriques-typhoide-et-paratyphoide-16689925.html"
+      },
+      {
+       "titre": "Dengue and severe dengue",
+       "organisme": "OMS",
+       "annee": "août 2025",
+       "lien": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+      },
+      {
+       "titre": "Influenza (seasonal)",
+       "organisme": "OMS",
+       "annee": "février 2025",
+       "lien": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)"
+      }
+     ],
+     "aides": [
+      "Où vit la patiente et comment se protège-t-elle la nuit ?",
+      "Devant toute fièvre dans cette zone, un test simple doit être fait avant de traiter.",
+      "Le test est positif et il n'y a pas eu de traitement récent. Cherchez maintenant, un par un, les signes de gravité.",
+      "Le diagnostic retenu est un paludisme simple (non compliqué) à Plasmodium falciparum. L'infection est confirmée ; la patiente est consciente, boit, marche, sans ictère, saignement ni détresse respiratoire. Cela décide à la fois de la forme et du lieu de traitement."
+     ]
+    }
+   },
+   "provenance": [
+    {
+     "champ": "donnees_personnelles.age",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "donnees_personnelles.sexe",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "donnees_personnelles.etat_civil",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "donnees_personnelles.profession",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "donnees_personnelles.nombre_enfants",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "donnees_personnelles.groupe_sanguin",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "motif",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "symptomes",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "antecedents_familiaux",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "antecedents_medicaux.allergies",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "antecedents_medicaux.maladies",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "antecedents_medicaux.chirurgies",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "antecedents_medicaux.obstetricaux",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "traitements_en_cours",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.qualite_eau",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.moustiquaire",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.animal_compagnie",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.voyages",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.activites_physiques",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.addictions",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "constantes",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "examen_physique",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "examens_complementaires",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "difficulte",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "examens_complementaires.0.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, MSF ; Paludisme, OMS"
+    },
+    {
+     "champ": "examens_complementaires.1.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, MSF"
+    },
+    {
+     "champ": "examens_complementaires.2.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, MSF"
+    },
+    {
+     "champ": "examens_complementaires.3.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, OMS"
+    },
+    {
+     "champ": "examens_complementaires.4.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Fièvres entériques, MSF"
+    },
+    {
+     "champ": "examens_complementaires.5.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.diagnostic",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.differentiels",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.0.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, MSF"
+    },
+    {
+     "champ": "solution.indices_cles.0.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.1.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, MSF ; Fièvres entériques, MSF ; Dengue, OMS ; Grippe, OMS"
+    },
+    {
+     "champ": "solution.indices_cles.1.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.2.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, MSF ; Paludisme, OMS"
+    },
+    {
+     "champ": "solution.indices_cles.2.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.3.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Fièvres entériques, MSF"
+    },
+    {
+     "champ": "solution.indices_cles.3.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.4.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Grippe, OMS"
+    },
+    {
+     "champ": "solution.indices_cles.4.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.5.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Dengue, OMS"
+    },
+    {
+     "champ": "solution.indices_cles.5.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.signes_gravite",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, MSF"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.0",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, MSF ; Paludisme, OMS"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.1",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, MSF"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.2",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, MSF"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.3",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, MSF"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.4",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, OMS"
+    },
+    {
+     "champ": "solution.explication",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, MSF"
+    },
+    {
+     "champ": "solution.aides",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.sources",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    }
+   ],
+   "champs_suspects": [],
+   "historique": [
+    {
+     "version": 1,
+     "date": "2026-12-07T08:30:00.000Z",
+     "auteur": "Équipe pédagogique",
+     "action": "creation",
+     "commentaire": "Cas fictif rédigé pour la démonstration."
+    },
+    {
+     "version": 2,
+     "date": "2026-12-14T10:15:00.000Z",
+     "auteur": "Expert de démonstration",
+     "action": "validation",
+     "commentaire": "Validation simulée : relecture médicale à faire avant diffusion."
+    }
+   ],
+   "conduites_leurres": [
+    "Traiter la fièvre par un antipaludique sans faire de test de confirmation.",
+    "Hospitaliser d'emblée pour un traitement injectable.",
+    "Demander un sérodiagnostic de Widal avant de choisir le traitement.",
+    "Attendre une radiographie du thorax avant de traiter."
+   ],
+   "synonymes_diagnostic": [
+    "Paludisme simple",
+    "Paludisme non compliqué",
+    "Paludisme simple (non compliqué) à Plasmodium falciparum",
+    "Paludisme simple à P. falciparum",
+    "Accès palustre simple",
+    "Malaria non compliquée"
+   ]
+  },
+  {
+   "id": "cas-inf-002",
+   "code": "INF-002",
+   "fictif": true,
+   "statut": "a_verifier",
+   "specialite_id": "infectiologie",
+   "pathologie": "Fièvre typhoïde",
+   "difficulte": 2,
+   "motif": "Fièvre depuis 10 jours, douleurs abdominales",
+   "champs_suspects_restants": 2,
+   "rubriques_manquantes": [
+    "traitement_en_cours"
+   ],
+   "modifie_le": "2026-12-21T09:10:00.000Z",
+   "version": 1,
+   "contenu": {
+    "motif": "Fièvre depuis 10 jours, douleurs abdominales",
+    "donnees_personnelles": {
+     "age": "15-19 ans",
+     "sexe": "Masculin",
+     "etat_civil": null,
+     "profession": null,
+     "nombre_enfants": null,
+     "groupe_sanguin": null
+    },
+    "symptomes": [
+     {
+      "nom": "Fièvre",
+      "localisation": "générale",
+      "debut": "il y a 10 jours",
+      "frequence": "continue",
+      "duree": "10 jours",
+      "evolution": "montée progressive puis plateau",
+      "activite_declenchante": "aucune",
+      "degre": "sévère"
+     },
+     {
+      "nom": "Douleur abdominale",
+      "localisation": "diffuse",
+      "debut": "il y a 7 jours",
+      "frequence": "quotidienne",
+      "duree": "plusieurs heures",
+      "evolution": "stable",
+      "activite_declenchante": "aucune",
+      "degre": "modéré"
+     },
+     {
+      "nom": "Constipation",
+      "localisation": "abdomen",
+      "debut": "il y a 7 jours",
+      "frequence": "continue",
+      "duree": "7 jours",
+      "evolution": "stable",
+      "activite_declenchante": null,
+      "degre": "modéré"
+     },
+     {
+      "nom": "Céphalées",
+      "localisation": "frontales",
+      "debut": "il y a 9 jours",
+      "frequence": "quotidiennes",
+      "duree": "continues",
+      "evolution": "stable",
+      "activite_declenchante": "aucune",
+      "degre": "modéré"
+     },
+     {
+      "nom": "Toux sèche",
+      "localisation": "thorax",
+      "debut": "il y a 5 jours",
+      "frequence": "intermittente",
+      "duree": "brève",
+      "evolution": "stable",
+      "activite_declenchante": "aucune",
+      "degre": "léger"
+     },
+     {
+      "nom": "Fatigue",
+      "localisation": "générale",
+      "debut": "il y a 8 jours",
+      "frequence": "continue",
+      "duree": "8 jours",
+      "evolution": "aggravation",
+      "activite_declenchante": "effort",
+      "degre": "modéré"
+     }
+    ],
+    "antecedents_familiaux": "Un membre du foyer, [NOM MASQUÉ], a eu une fièvre prolongée le mois précédent",
+    "antecedents_medicaux": {
+     "allergies": [],
+     "maladies": [
+      {
+       "nom": "Aucun antécédent connu",
+       "periode": null,
+       "observation": "Vaccination contre la typhoïde non faite",
+       "traitement": null,
+       "traitement_duree": null,
+       "traitement_posologie": null
+      }
+     ],
+     "chirurgies": [],
+     "obstetricaux": null
+    },
+    "traitements_en_cours": [],
+    "mode_de_vie": {
+     "qualite_eau": "Eau de puits non traitée, [LIEU MASQUÉ] ; repas souvent pris dans la rue",
+     "moustiquaire": "Utilisée chaque nuit",
+     "animal_compagnie": null,
+     "voyages": [
+      {
+       "lieu": "Pas de voyage récent",
+       "frequence": null,
+       "duree": null
+      }
+     ],
+     "activites_physiques": [],
+     "addictions": []
+    },
+    "constantes": [
+     {
+      "nom": "Température",
+      "valeur": "39,5",
+      "unite": "°C"
+     },
+     {
+      "nom": "Fréquence cardiaque",
+      "valeur": "82",
+      "unite": "/min"
+     },
+     {
+      "nom": "Tension artérielle",
+      "valeur": "110/68",
+      "unite": "mmHg"
+     },
+     {
+      "nom": "Fréquence respiratoire",
+      "valeur": "20",
+      "unite": "/min"
+     },
+     {
+      "nom": "SpO2",
+      "valeur": "98",
+      "unite": "%"
+     },
+     {
+      "nom": "Conscience",
+      "valeur": "normale",
+      "unite": null
+     },
+     {
+      "nom": "Poids",
+      "valeur": "60",
+      "unite": "kg"
+     }
+    ],
+    "examen_physique": [
+     {
+      "nom": "Abdomen",
+      "resultat": "Sensible, souple, sans défense ni contracture"
+     },
+     {
+      "nom": "Rate, foie",
+      "resultat": "Rate palpable, foie à la limite supérieure"
+     },
+     {
+      "nom": "Peau du tronc",
+      "resultat": "Quelques macules rosées"
+     },
+     {
+      "nom": "Pouls et température",
+      "resultat": "Pouls lent pour la température (dissociation)"
+     },
+     {
+      "nom": "Neurologique",
+      "resultat": "Conscience normale, nuque souple"
+     },
+     {
+      "nom": "Conjonctives",
+      "resultat": "Normales, ni ictère ni rougeur"
+     }
+    ],
+    "examens_complementaires": [
+     {
+      "id": "inf-002-examen-1",
+      "nom": "Hémoculture avec antibiogramme",
+      "resultat": "Salmonella Typhi, sensible à l'azithromycine et à la ceftriaxone",
+      "anatomie": "sang",
+      "pertinence": "indispensable"
+     },
+     {
+      "id": "inf-002-examen-2",
+      "nom": "TDR du paludisme",
+      "resultat": "Négatif, répété 4 h plus tard : négatif",
+      "anatomie": "sang",
+      "pertinence": "indispensable"
+     },
+     {
+      "id": "inf-002-examen-3",
+      "nom": "Coproculture",
+      "resultat": "Salmonella Typhi",
+      "anatomie": "selles",
+      "pertinence": "pertinent"
+     },
+     {
+      "id": "inf-002-examen-4",
+      "nom": "Goutte épaisse et frottis",
+      "resultat": "Négatifs",
+      "anatomie": "sang",
+      "pertinence": "pertinent"
+     },
+     {
+      "id": "inf-002-examen-5",
+      "nom": "Sérodiagnostic de Widal",
+      "resultat": "Positif (O 1/160)",
+      "anatomie": "sang",
+      "pertinence": "inutile"
+     },
+     {
+      "id": "inf-002-examen-6",
+      "nom": "Scanner abdominal",
+      "resultat": null,
+      "anatomie": "abdomen",
+      "pertinence": "inutile"
+     }
+    ],
+    "solution": {
+     "diagnostic": "Fièvre typhoïde non compliquée",
+     "differentiels": [
+      "Paludisme",
+      "Leptospirose",
+      "Dengue",
+      "Sepsis d'autre origine"
+     ],
+     "indices_cles": [
+      {
+       "id": "inf-002-indice-1",
+       "libelle": "Hémoculture à Salmonella Typhi",
+       "poids": [
+        {
+         "hypothese": "Fièvre typhoïde non compliquée",
+         "valeur": 3
+        },
+        {
+         "hypothese": "Paludisme",
+         "valeur": -1
+        },
+        {
+         "hypothese": "Leptospirose",
+         "valeur": -2
+        },
+        {
+         "hypothese": "Dengue",
+         "valeur": -2
+        },
+        {
+         "hypothese": "Sepsis d'autre origine",
+         "valeur": -1
+        }
+       ]
+      },
+      {
+       "id": "inf-002-indice-2",
+       "libelle": "Fièvre montée progressivement, 10 jours",
+       "poids": [
+        {
+         "hypothese": "Fièvre typhoïde non compliquée",
+         "valeur": 2
+        },
+        {
+         "hypothese": "Paludisme",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Leptospirose",
+         "valeur": -2
+        },
+        {
+         "hypothese": "Dengue",
+         "valeur": -2
+        },
+        {
+         "hypothese": "Sepsis d'autre origine",
+         "valeur": -1
+        }
+       ]
+      },
+      {
+       "id": "inf-002-indice-3",
+       "libelle": "Pouls lent pour la température, macules du tronc",
+       "poids": [
+        {
+         "hypothese": "Fièvre typhoïde non compliquée",
+         "valeur": 2
+        },
+        {
+         "hypothese": "Paludisme",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Leptospirose",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Dengue",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Sepsis d'autre origine",
+         "valeur": -1
+        }
+       ]
+      },
+      {
+       "id": "inf-002-indice-4",
+       "libelle": "Eau non traitée, repas de rue",
+       "poids": [
+        {
+         "hypothese": "Fièvre typhoïde non compliquée",
+         "valeur": 2
+        },
+        {
+         "hypothese": "Paludisme",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Leptospirose",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Dengue",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Sepsis d'autre origine",
+         "valeur": 0
+        }
+       ]
+      },
+      {
+       "id": "inf-002-indice-5",
+       "libelle": "Deux TDR et goutte épaisse négatifs",
+       "poids": [
+        {
+         "hypothese": "Fièvre typhoïde non compliquée",
+         "valeur": 1
+        },
+        {
+         "hypothese": "Paludisme",
+         "valeur": -3
+        },
+        {
+         "hypothese": "Leptospirose",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Dengue",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Sepsis d'autre origine",
+         "valeur": 0
+        }
+       ]
+      },
+      {
+       "id": "inf-002-indice-6",
+       "libelle": "Conjonctives normales, pas de contact avec eau souillée signalé",
+       "poids": [
+        {
+         "hypothese": "Fièvre typhoïde non compliquée",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Paludisme",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Leptospirose",
+         "valeur": -1
+        },
+        {
+         "hypothese": "Dengue",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Sepsis d'autre origine",
+         "valeur": 0
+        }
+       ]
+      }
+     ],
+     "signes_gravite": [
+      "Aspect toxique",
+      "Altération de la conscience",
+      "Vomissements empêchant la voie orale",
+      "Hémorragie ou perforation intestinale",
+      "Péritonite",
+      "Choc"
+     ],
+     "conduite_a_tenir": [
+      "Traiter en ambulatoire : cas non compliqué, voie orale possible.",
+      "Azithromycine par voie orale, 500 mg à 1 g une fois par jour pendant 7 jours ; autre premier choix : céfixime 200 mg 2 fois par jour pendant 10 à 14 jours. Adapter aux sensibilités locales et aux recommandations nationales.",
+      "Hydrater, traiter la fièvre ; elle disparaît en général 4 à 5 jours après le début d'un antibiotique efficace.",
+      "Conseiller le lavage des mains et de ne pas préparer les repas des autres pendant la maladie.",
+      "Faire revenir sans attendre si trouble de la conscience, vomissements persistants, sang dans les selles ou douleur abdominale brutale."
+     ],
+     "explication": "Une fièvre longue, d'installation progressive, avec troubles digestifs et eau non traitée oriente vers une fièvre entérique, mais le tableau clinique ne suffit pas car il ressemble à d'autres infections de la zone. Le paludisme doit être écarté, puis la preuve vient de la culture. Le Widal positif est un piège : il ne confirme rien à lui seul. Ici, tous les signes de gravité recherchés sont négatifs.",
+     "sources": [
+      {
+       "titre": "Guide clinique et thérapeutique : Paludisme",
+       "organisme": "MSF",
+       "annee": "mise à jour juin 2026",
+       "lien": "https://medicalguidelines.msf.org/fr/viewport/CG/francais/paludisme-16689755.html"
+      },
+      {
+       "titre": "Guide clinique et thérapeutique : Fièvres entériques (typhoïde et paratyphoïde)",
+       "organisme": "MSF",
+       "annee": "mars 2024",
+       "lien": "https://medicalguidelines.msf.org/fr/viewport/CG/francais/fievres-enteriques-typhoide-et-paratyphoide-16689925.html"
+      },
+      {
+       "titre": "Dengue and severe dengue",
+       "organisme": "OMS",
+       "annee": "août 2025",
+       "lien": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+      },
+      {
+       "titre": "Leptospirose",
+       "organisme": "Manuel MSD",
+       "annee": "janvier 2025",
+       "lien": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/spirochètes/leptospirose"
+      },
+      {
+       "titre": "Typhoid",
+       "organisme": "OMS",
+       "annee": "mars 2023",
+       "lien": "https://www.who.int/news-room/fact-sheets/detail/typhoid"
+      }
+     ],
+     "aides": [
+      "Comparez la durée et la montée de cette fièvre avec celles d'une fièvre banale.",
+      "Regardez l'eau de boisson, le ventre et le rapport entre pouls et température.",
+      "Deux tests du paludisme sont négatifs. Quel prélèvement apporte une preuve bactériologique, et quel test sanguin courant ne le fait pas ?",
+      "Le diagnostic retenu est une fièvre typhoïde non compliquée. Une fièvre en plateau au-delà d'une semaine, un pouls trop lent, des macules du tronc et une rate palpable désignent une infection bactérienne d'origine digestive ; l'hémoculture tranche."
+     ]
+    }
+   },
+   "provenance": [
+    {
+     "champ": "donnees_personnelles.age",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "donnees_personnelles.sexe",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "donnees_personnelles.etat_civil",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "donnees_personnelles.profession",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "donnees_personnelles.nombre_enfants",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "donnees_personnelles.groupe_sanguin",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "motif",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "symptomes",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "antecedents_familiaux",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "antecedents_medicaux.allergies",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "antecedents_medicaux.maladies",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "antecedents_medicaux.chirurgies",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "traitements_en_cours",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.qualite_eau",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.moustiquaire",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.animal_compagnie",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.voyages",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.activites_physiques",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.addictions",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "constantes",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "examen_physique",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "examens_complementaires",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "symptomes.2.activite_declenchante",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "difficulte",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "examens_complementaires.0.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Fièvres entériques, MSF"
+    },
+    {
+     "champ": "examens_complementaires.1.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Fièvres entériques, MSF ; Paludisme, MSF"
+    },
+    {
+     "champ": "examens_complementaires.2.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Fièvres entériques, MSF"
+    },
+    {
+     "champ": "examens_complementaires.3.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, MSF"
+    },
+    {
+     "champ": "examens_complementaires.4.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Fièvres entériques, MSF"
+    },
+    {
+     "champ": "examens_complementaires.5.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.diagnostic",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.differentiels",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Fièvres entériques, MSF"
+    },
+    {
+     "champ": "solution.indices_cles.0.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Fièvres entériques, MSF"
+    },
+    {
+     "champ": "solution.indices_cles.0.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.1.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Fièvres entériques, MSF ; Leptospirose, Manuel MSD ; Dengue, OMS"
+    },
+    {
+     "champ": "solution.indices_cles.1.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.2.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Fièvres entériques, MSF"
+    },
+    {
+     "champ": "solution.indices_cles.2.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.3.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Typhoïde, OMS"
+    },
+    {
+     "champ": "solution.indices_cles.3.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.4.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, MSF"
+    },
+    {
+     "champ": "solution.indices_cles.4.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.5.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Leptospirose, Manuel MSD"
+    },
+    {
+     "champ": "solution.indices_cles.5.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.signes_gravite",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Fièvres entériques, MSF"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.0",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Fièvres entériques, MSF"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.1",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Fièvres entériques, MSF"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.2",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Fièvres entériques, MSF"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.3",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Typhoïde, OMS"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.4",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.explication",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Fièvres entériques, MSF"
+    },
+    {
+     "champ": "solution.aides",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.sources",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    }
+   ],
+   "champs_suspects": [
+    {
+     "id": "inf-002-suspect-1",
+     "champ": "antecedents_familiaux",
+     "extrait": "Un membre du foyer, [NOM MASQUÉ]",
+     "raison": "Nom de personne possible",
+     "traite": false
+    },
+    {
+     "id": "inf-002-suspect-2",
+     "champ": "mode_de_vie.qualite_eau",
+     "extrait": "Eau de puits non traitée, [LIEU MASQUÉ]",
+     "raison": "Lieu précis possible",
+     "traite": false
+    }
+   ],
+   "historique": [
+    {
+     "version": 1,
+     "date": "2026-12-21T09:10:00.000Z",
+     "auteur": "Équipe pédagogique",
+     "action": "creation",
+     "commentaire": "Cas fictif rédigé pour la démonstration. Deux champs à relire."
+    }
+   ],
+   "conduites_leurres": [
+    "Débuter l'antibiotique sur le seul résultat du Widal, sans culture.",
+    "Donner un traitement antipaludique malgré les tests négatifs.",
+    "Demander un scanner abdominal avant de traiter.",
+    "Retenir le diagnostic sur le seul tableau clinique, sans prélèvement."
+   ],
+   "synonymes_diagnostic": [
+    "Fièvre typhoïde",
+    "Typhoïde",
+    "Fièvre entérique",
+    "Fièvre entérique à Salmonella Typhi",
+    "Infection à Salmonella Typhi"
+   ]
+  },
+  {
+   "id": "cas-inf-003",
+   "code": "INF-003",
+   "fictif": true,
+   "statut": "valide",
+   "specialite_id": "infectiologie",
+   "pathologie": "Paludisme grave",
+   "difficulte": 3,
+   "motif": "Convulsions répétées et enfant qui ne répond plus",
+   "champs_suspects_restants": 0,
+   "rubriques_manquantes": [],
+   "modifie_le": "2026-12-16T15:05:00.000Z",
+   "version": 2,
+   "contenu": {
+    "motif": "Convulsions répétées et enfant qui ne répond plus",
+    "donnees_personnelles": {
+     "age": "2-5 ans",
+     "sexe": "Féminin",
+     "etat_civil": null,
+     "profession": null,
+     "nombre_enfants": null,
+     "groupe_sanguin": null
+    },
+    "symptomes": [
+     {
+      "nom": "Fièvre",
+      "localisation": "générale",
+      "debut": "il y a 3 jours",
+      "frequence": "continue",
+      "duree": "3 jours",
+      "evolution": "aggravation",
+      "activite_declenchante": "aucune",
+      "degre": "sévère"
+     },
+     {
+      "nom": "Convulsions généralisées",
+      "localisation": "corps entier",
+      "debut": "il y a 8 h",
+      "frequence": "3 épisodes en 8 h",
+      "duree": "2 à 5 min",
+      "evolution": "répétition",
+      "activite_declenchante": "aucune",
+      "degre": "sévère"
+     },
+     {
+      "nom": "Trouble de la conscience",
+      "localisation": "général",
+      "debut": "il y a 4 h",
+      "frequence": "continu",
+      "duree": "4 h",
+      "evolution": "aggravation",
+      "activite_declenchante": "après la 3e convulsion",
+      "degre": "sévère"
+     },
+     {
+      "nom": "Refus de boire",
+      "localisation": "général",
+      "debut": "il y a 1 jour",
+      "frequence": "continu",
+      "duree": "1 jour",
+      "evolution": "aggravation",
+      "activite_declenchante": "aucune",
+      "degre": "sévère"
+     },
+     {
+      "nom": "Vomissements",
+      "localisation": "abdomen",
+      "debut": "il y a 2 jours",
+      "frequence": "4 par jour",
+      "duree": "brefs",
+      "evolution": "stable",
+      "activite_declenchante": "prises orales",
+      "degre": "modéré"
+     }
+    ],
+    "antecedents_familiaux": "Pas d'épilepsie ; statut drépanocytaire des parents non renseigné",
+    "antecedents_medicaux": {
+     "allergies": [],
+     "maladies": [
+      {
+       "nom": "Aucune convulsion avant cet épisode",
+       "periode": null,
+       "observation": "Recherché, négatif",
+       "traitement": null,
+       "traitement_duree": null,
+       "traitement_posologie": null
+      }
+     ],
+     "chirurgies": [],
+     "obstetricaux": null
+    },
+    "traitements_en_cours": [
+     {
+      "nom": "Sirop de paracétamol",
+      "mode_transmission": null,
+      "debut": null,
+      "observation": null,
+      "efficacite": null
+     },
+     {
+      "nom": "Aucun antipaludique donné",
+      "mode_transmission": null,
+      "debut": null,
+      "observation": "Recherché, négatif",
+      "efficacite": null
+     }
+    ],
+    "mode_de_vie": {
+     "qualite_eau": null,
+     "moustiquaire": "Dort sans moustiquaire",
+     "animal_compagnie": null,
+     "voyages": [
+      {
+       "lieu": "Pas de voyage ; zone rurale de forte transmission",
+       "frequence": null,
+       "duree": null
+      }
+     ],
+     "activites_physiques": [],
+     "addictions": []
+    },
+    "constantes": [
+     {
+      "nom": "Température",
+      "valeur": "39,8",
+      "unite": "°C"
+     },
+     {
+      "nom": "Fréquence cardiaque",
+      "valeur": "168",
+      "unite": "/min"
+     },
+     {
+      "nom": "Tension artérielle",
+      "valeur": "88/52",
+      "unite": "mmHg"
+     },
+     {
+      "nom": "Fréquence respiratoire",
+      "valeur": "54",
+      "unite": "/min"
+     },
+     {
+      "nom": "SpO2",
+      "valeur": "95",
+      "unite": "%"
+     },
+     {
+      "nom": "Poids",
+      "valeur": "14",
+      "unite": "kg"
+     }
+    ],
+    "examen_physique": [
+     {
+      "nom": "Conscience",
+      "resultat": "Score de Blantyre 2/5"
+     },
+     {
+      "nom": "Nuque",
+      "resultat": "Souple, pas de signe de Kernig"
+     },
+     {
+      "nom": "Respiration",
+      "resultat": "Rapide, ample et profonde ; auscultation claire"
+     },
+     {
+      "nom": "Conjonctives, paumes",
+      "resultat": "Pâleur marquée, pas d'ictère"
+     },
+     {
+      "nom": "Circulation",
+      "resultat": "Extrémités tièdes, recoloration cutanée à 2 s"
+     },
+     {
+      "nom": "Peau",
+      "resultat": "Ni purpura ni pétéchie"
+     },
+     {
+      "nom": "Abdomen",
+      "resultat": "Rate palpable"
+     }
+    ],
+    "examens_complementaires": [
+     {
+      "id": "inf-003-examen-1",
+      "nom": "Glycémie au doigt",
+      "resultat": "1,8 mmol/L",
+      "anatomie": "sang",
+      "pertinence": "indispensable"
+     },
+     {
+      "id": "inf-003-examen-2",
+      "nom": "TDR du paludisme et frottis",
+      "resultat": "Positifs, P. falciparum, parasitémie 6 %, plus de 10 000 parasites/µL",
+      "anatomie": "sang",
+      "pertinence": "indispensable"
+     },
+     {
+      "id": "inf-003-examen-3",
+      "nom": "Hémoglobine",
+      "resultat": "4,6 g/dL",
+      "anatomie": "sang",
+      "pertinence": "indispensable"
+     },
+     {
+      "id": "inf-003-examen-4",
+      "nom": "Lactate veineux",
+      "resultat": "7 mmol/L",
+      "anatomie": "sang",
+      "pertinence": "pertinent"
+     },
+     {
+      "id": "inf-003-examen-5",
+      "nom": "Groupe sanguin et épreuve de compatibilité",
+      "resultat": "Compatible",
+      "anatomie": "sang",
+      "pertinence": "indispensable"
+     },
+     {
+      "id": "inf-003-examen-6",
+      "nom": "Ponction lombaire",
+      "resultat": "Liquide clair, 2 leucocytes/mm³, protéines 25 mg/dL",
+      "anatomie": "système nerveux",
+      "pertinence": "indispensable"
+     },
+     {
+      "id": "inf-003-examen-7",
+      "nom": "Hémoculture",
+      "resultat": "En cours",
+      "anatomie": "sang",
+      "pertinence": "pertinent"
+     },
+     {
+      "id": "inf-003-examen-8",
+      "nom": "Créatininémie",
+      "resultat": "60 µmol/L",
+      "anatomie": "rein",
+      "pertinence": "pertinent"
+     },
+     {
+      "id": "inf-003-examen-9",
+      "nom": "Sérodiagnostic de Widal",
+      "resultat": null,
+      "anatomie": "sang",
+      "pertinence": "inutile"
+     },
+     {
+      "id": "inf-003-examen-10",
+      "nom": "Électroencéphalogramme en urgence",
+      "resultat": null,
+      "anatomie": "système nerveux",
+      "pertinence": "inutile"
+     }
+    ],
+    "solution": {
+     "diagnostic": "Paludisme grave à Plasmodium falciparum, forme neurologique",
+     "differentiels": [
+      "Méningite bactérienne",
+      "Hypoglycémie isolée d'une autre cause",
+      "Sepsis bactérien",
+      "Crise convulsive fébrile au cours d'un paludisme simple"
+     ],
+     "indices_cles": [
+      {
+       "id": "inf-003-indice-1",
+       "libelle": "TDR et frottis positifs, 6 %",
+       "poids": [
+        {
+         "hypothese": "Paludisme grave à Plasmodium falciparum, forme neurologique",
+         "valeur": 3
+        },
+        {
+         "hypothese": "Méningite bactérienne",
+         "valeur": -1
+        },
+        {
+         "hypothese": "Hypoglycémie isolée d'une autre cause",
+         "valeur": -1
+        },
+        {
+         "hypothese": "Sepsis bactérien",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Crise convulsive fébrile au cours d'un paludisme simple",
+         "valeur": 2
+        }
+       ]
+      },
+      {
+       "id": "inf-003-indice-2",
+       "libelle": "Blantyre 2, soit moins de 3",
+       "poids": [
+        {
+         "hypothese": "Paludisme grave à Plasmodium falciparum, forme neurologique",
+         "valeur": 3
+        },
+        {
+         "hypothese": "Méningite bactérienne",
+         "valeur": 2
+        },
+        {
+         "hypothese": "Hypoglycémie isolée d'une autre cause",
+         "valeur": 2
+        },
+        {
+         "hypothese": "Sepsis bactérien",
+         "valeur": 1
+        },
+        {
+         "hypothese": "Crise convulsive fébrile au cours d'un paludisme simple",
+         "valeur": -3
+        }
+       ]
+      },
+      {
+       "id": "inf-003-indice-3",
+       "libelle": "3 convulsions en moins de 24 h",
+       "poids": [
+        {
+         "hypothese": "Paludisme grave à Plasmodium falciparum, forme neurologique",
+         "valeur": 2
+        },
+        {
+         "hypothese": "Méningite bactérienne",
+         "valeur": 2
+        },
+        {
+         "hypothese": "Hypoglycémie isolée d'une autre cause",
+         "valeur": 1
+        },
+        {
+         "hypothese": "Sepsis bactérien",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Crise convulsive fébrile au cours d'un paludisme simple",
+         "valeur": -3
+        }
+       ]
+      },
+      {
+       "id": "inf-003-indice-4",
+       "libelle": "Nuque souple, liquide céphalorachidien normal",
+       "poids": [
+        {
+         "hypothese": "Paludisme grave à Plasmodium falciparum, forme neurologique",
+         "valeur": 2
+        },
+        {
+         "hypothese": "Méningite bactérienne",
+         "valeur": -3
+        },
+        {
+         "hypothese": "Hypoglycémie isolée d'une autre cause",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Sepsis bactérien",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Crise convulsive fébrile au cours d'un paludisme simple",
+         "valeur": 0
+        }
+       ]
+      },
+      {
+       "id": "inf-003-indice-5",
+       "libelle": "Glycémie 1,8, soit moins de 2,2 mmol/L",
+       "poids": [
+        {
+         "hypothese": "Paludisme grave à Plasmodium falciparum, forme neurologique",
+         "valeur": 2
+        },
+        {
+         "hypothese": "Méningite bactérienne",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Hypoglycémie isolée d'une autre cause",
+         "valeur": 3
+        },
+        {
+         "hypothese": "Sepsis bactérien",
+         "valeur": 1
+        },
+        {
+         "hypothese": "Crise convulsive fébrile au cours d'un paludisme simple",
+         "valeur": -2
+        }
+       ]
+      },
+      {
+       "id": "inf-003-indice-6",
+       "libelle": "Hémoglobine 4,6, soit 5 g/dL ou moins",
+       "poids": [
+        {
+         "hypothese": "Paludisme grave à Plasmodium falciparum, forme neurologique",
+         "valeur": 2
+        },
+        {
+         "hypothese": "Méningite bactérienne",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Hypoglycémie isolée d'une autre cause",
+         "valeur": -1
+        },
+        {
+         "hypothese": "Sepsis bactérien",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Crise convulsive fébrile au cours d'un paludisme simple",
+         "valeur": -2
+        }
+       ]
+      },
+      {
+       "id": "inf-003-indice-7",
+       "libelle": "Respiration ample et profonde, lactate 7, soit 5 ou plus",
+       "poids": [
+        {
+         "hypothese": "Paludisme grave à Plasmodium falciparum, forme neurologique",
+         "valeur": 2
+        },
+        {
+         "hypothese": "Méningite bactérienne",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Hypoglycémie isolée d'une autre cause",
+         "valeur": -1
+        },
+        {
+         "hypothese": "Sepsis bactérien",
+         "valeur": 2
+        },
+        {
+         "hypothese": "Crise convulsive fébrile au cours d'un paludisme simple",
+         "valeur": -2
+        }
+       ]
+      }
+     ],
+     "signes_gravite": [
+      "Trouble de la conscience",
+      "Plus de 2 convulsions en 24 h",
+      "Hypoglycémie",
+      "Acidose",
+      "Anémie sévère",
+      "Incapacité à boire"
+     ],
+     "conduite_a_tenir": [
+      "Hospitaliser. Libérer les voies aériennes, coucher sur le côté, poser une voie veineuse, peser l'enfant.",
+      "Corriger tout de suite l'hypoglycémie puis entretenir par une perfusion glucosée. Dose selon le protocole du service (non vérifiée ici).",
+      "Artésunate injectable sans attendre : 3 mg/kg par dose sous 20 kg, soit 42 mg pour 14 kg, à l'admission, à 12 h, à 24 h, puis une fois par jour ; au moins 24 h, 7 jours au maximum. En injection lente, jamais en perfusion.",
+      "Traiter les convulsions (benzodiazépine) et recontrôler la glycémie.",
+      "Transfuser : recommandé en zone de forte transmission sous 5 g/dL.",
+      "Antibiotique à large spectre chez tout enfant atteint de forme grave jusqu'à exclusion d'une infection bactérienne sévère : ceftriaxone 80 mg/kg toutes les 24 h, 100 mg/kg si suspicion de méningite, 4 g au maximum.",
+      "Pas de remplissage rapide en bolus : contre-indiqué.",
+      "Surveiller toutes les heures conscience, constantes, glycémie, diurèse.",
+      "Dès que l'enfant peut avaler, traitement complet de 3 jours par combinaison orale. Surveiller une anémie hémolytique retardée, 2 à 3 semaines après."
+     ],
+     "explication": "Paludisme grave à Plasmodium falciparum avec atteinte neurologique, hypoglycémie, acidose et anémie sévère. Un seul critère suffit pour parler de forme grave ; il y en a cinq ici (conscience, convulsions, glycémie, hémoglobine, acidose). La parasitémie de 6 % est sous le seuil de 10 % : ce chiffre ne doit pas rassurer. Une atteinte palustre du cerveau ne donne pas de raideur de nuque, mais la méningite non traitée est presque toujours mortelle : il faut l'écarter. Un sepsis bactérien reste possible en association.",
+     "sources": [
+      {
+       "titre": "Guide clinique et thérapeutique : Paludisme",
+       "organisme": "MSF",
+       "annee": "mise à jour juin 2026",
+       "lien": "https://medicalguidelines.msf.org/fr/viewport/CG/francais/paludisme-16689755.html"
+      },
+      {
+       "titre": "WHO guidelines for malaria (version du 30 novembre 2024)",
+       "organisme": "OMS",
+       "annee": "2024",
+       "lien": "https://www.who.int/publications/i/item/guidelines-for-malaria"
+      },
+      {
+       "titre": "Guide clinique et thérapeutique : Fièvres entériques (typhoïde et paratyphoïde)",
+       "organisme": "MSF",
+       "annee": "mars 2024",
+       "lien": "https://medicalguidelines.msf.org/fr/viewport/CG/francais/fievres-enteriques-typhoide-et-paratyphoide-16689925.html"
+      },
+      {
+       "titre": "Guide clinique et thérapeutique : Méningite bactérienne",
+       "organisme": "MSF",
+       "annee": "date non relevée",
+       "lien": "https://medicalguidelines.msf.org/fr/viewport/CG/francais/meningite-bacterienne-16689902.html"
+      },
+      {
+       "titre": "Médicaments essentiels : Artésunate injectable",
+       "organisme": "MSF",
+       "annee": "juin 2025",
+       "lien": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/artesunate-injectable-16686647.html"
+      }
+     ],
+     "aides": [
+      "Avant de chercher le nom de la maladie : qu'est-ce qui peut tuer cette enfant dans l'heure ?",
+      "Devant tout enfant inconscient, un geste au bout du doigt prend moins d'une minute.",
+      "Comptez les critères de gravité : conscience, nombre de convulsions, glycémie, hémoglobine, respiration. Puis demandez-vous ce qu'il faut écarter dans le système nerveux.",
+      "Le diagnostic retenu est un paludisme grave à Plasmodium falciparum, forme neurologique. Le parasite est présent et cinq critères de gravité sont réunis. La nuque souple et le liquide clair écartent l'autre urgence. La voie orale est exclue : le traitement est injectable et immédiat."
+     ]
+    }
+   },
+   "provenance": [
+    {
+     "champ": "donnees_personnelles.age",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "donnees_personnelles.sexe",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "donnees_personnelles.groupe_sanguin",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "motif",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "symptomes",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "antecedents_familiaux",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "antecedents_medicaux.allergies",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "antecedents_medicaux.maladies",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "antecedents_medicaux.chirurgies",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "traitements_en_cours",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.qualite_eau",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.moustiquaire",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.animal_compagnie",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.voyages",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.activites_physiques",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.addictions",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "constantes",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "examen_physique",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "examens_complementaires",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "difficulte",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "examens_complementaires.0.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, MSF ; Paludisme, OMS"
+    },
+    {
+     "champ": "examens_complementaires.1.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, MSF ; Paludisme, OMS"
+    },
+    {
+     "champ": "examens_complementaires.2.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, MSF ; Paludisme, OMS"
+    },
+    {
+     "champ": "examens_complementaires.3.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, OMS"
+    },
+    {
+     "champ": "examens_complementaires.4.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, OMS"
+    },
+    {
+     "champ": "examens_complementaires.5.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, MSF ; Paludisme, OMS"
+    },
+    {
+     "champ": "examens_complementaires.6.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, OMS"
+    },
+    {
+     "champ": "examens_complementaires.7.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, OMS"
+    },
+    {
+     "champ": "examens_complementaires.8.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Fièvres entériques, MSF"
+    },
+    {
+     "champ": "examens_complementaires.9.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.diagnostic",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.differentiels",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.0.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, MSF ; Paludisme, OMS"
+    },
+    {
+     "champ": "solution.indices_cles.0.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.1.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, OMS"
+    },
+    {
+     "champ": "solution.indices_cles.1.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.2.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, MSF ; Paludisme, OMS"
+    },
+    {
+     "champ": "solution.indices_cles.2.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.3.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, OMS ; Méningite bactérienne, MSF"
+    },
+    {
+     "champ": "solution.indices_cles.3.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.4.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, OMS"
+    },
+    {
+     "champ": "solution.indices_cles.4.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.5.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, OMS"
+    },
+    {
+     "champ": "solution.indices_cles.5.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.6.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, OMS"
+    },
+    {
+     "champ": "solution.indices_cles.6.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.signes_gravite",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, MSF ; Paludisme, OMS"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.0",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, MSF ; Paludisme, OMS"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.1",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, OMS"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.2",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, MSF ; Paludisme, OMS ; Artésunate injectable, MSF"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.3",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, OMS"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.4",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, OMS"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.5",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, MSF"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.6",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, OMS"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.7",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, MSF"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.8",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, MSF ; Paludisme, OMS ; Artésunate injectable, MSF"
+    },
+    {
+     "champ": "solution.explication",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Paludisme, OMS"
+    },
+    {
+     "champ": "solution.aides",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.sources",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    }
+   ],
+   "champs_suspects": [],
+   "historique": [
+    {
+     "version": 1,
+     "date": "2026-12-08T13:40:00.000Z",
+     "auteur": "Équipe pédagogique",
+     "action": "creation",
+     "commentaire": "Cas fictif rédigé pour la démonstration. Doses de glucose et de benzodiazépine à préciser selon le protocole du service."
+    },
+    {
+     "version": 2,
+     "date": "2026-12-16T15:05:00.000Z",
+     "auteur": "Expert de démonstration",
+     "action": "validation",
+     "commentaire": "Validation simulée : relecture médicale à faire avant diffusion."
+    }
+   ],
+   "conduites_leurres": [
+    "Attendre tous les résultats, dont la ponction lombaire, avant de débuter le traitement antipaludique.",
+    "Débuter d'emblée une combinaison antipaludique par voie orale.",
+    "Renoncer au traitement injectable parce que la parasitémie est inférieure à 10 %.",
+    "Faire un électroencéphalogramme en urgence avant de traiter."
+   ],
+   "synonymes_diagnostic": [
+    "Paludisme grave",
+    "Paludisme sévère",
+    "Paludisme grave de l'enfant",
+    "Paludisme cérébral",
+    "Neuropaludisme",
+    "Accès pernicieux palustre"
+   ]
+  },
+  {
+   "id": "cas-car-001",
+   "code": "CAR-001",
+   "fictif": true,
+   "statut": "valide",
+   "specialite_id": "cardiologie",
+   "pathologie": "Syndrome coronarien aigu",
+   "difficulte": 1,
+   "motif": "Douleur thoracique depuis 2 heures",
+   "champs_suspects_restants": 0,
+   "rubriques_manquantes": [],
+   "modifie_le": "2026-12-17T11:45:00.000Z",
+   "version": 3,
+   "contenu": {
+    "motif": "Douleur thoracique depuis 2 heures",
+    "donnees_personnelles": {
+     "age": "50-59 ans",
+     "sexe": "Masculin",
+     "etat_civil": null,
+     "profession": null,
+     "nombre_enfants": null,
+     "groupe_sanguin": null
+    },
+    "symptomes": [
+     {
+      "nom": "Douleur en étau",
+      "localisation": "derrière le sternum, vers la mâchoire et le bras gauche",
+      "debut": "il y a 2 h",
+      "frequence": "continue",
+      "duree": "2 h",
+      "evolution": "ne cède pas au repos",
+      "activite_declenchante": "port d'une charge lourde",
+      "degre": "sévère"
+     },
+     {
+      "nom": "Essoufflement",
+      "localisation": "thorax",
+      "debut": "il y a 1 h",
+      "frequence": "continu",
+      "duree": "1 h",
+      "evolution": "stable",
+      "activite_declenchante": "aucune",
+      "degre": "léger"
+     },
+     {
+      "nom": "Nausées",
+      "localisation": "abdomen",
+      "debut": "il y a 1 h",
+      "frequence": "continues",
+      "duree": "1 h",
+      "evolution": "stable",
+      "activite_declenchante": "aucune",
+      "degre": "léger"
+     }
+    ],
+    "antecedents_familiaux": "Père décédé d'une maladie cardiaque avant 60 ans",
+    "antecedents_medicaux": {
+     "allergies": [],
+     "maladies": [
+      {
+       "nom": "Hypertension artérielle",
+       "periode": null,
+       "observation": null,
+       "traitement": null,
+       "traitement_duree": null,
+       "traitement_posologie": null
+      },
+      {
+       "nom": "Bilan lipidique et glycémie",
+       "periode": null,
+       "observation": null,
+       "traitement": null,
+       "traitement_duree": null,
+       "traitement_posologie": null
+      },
+      {
+       "nom": "Pas d'AVC",
+       "periode": null,
+       "observation": "Recherché, négatif",
+       "traitement": null,
+       "traitement_duree": null,
+       "traitement_posologie": null
+      },
+      {
+       "nom": "Pas de saignement récent",
+       "periode": null,
+       "observation": "Recherché, négatif",
+       "traitement": null,
+       "traitement_duree": null,
+       "traitement_posologie": null
+      }
+     ],
+     "chirurgies": [
+      {
+       "nom": "Pas de chirurgie récente",
+       "date": null
+      }
+     ],
+     "obstetricaux": null
+    },
+    "traitements_en_cours": [
+     {
+      "nom": "Amlodipine 5 mg par jour",
+      "mode_transmission": null,
+      "debut": null,
+      "observation": null,
+      "efficacite": null
+     },
+     {
+      "nom": "Pas d'anticoagulant",
+      "mode_transmission": null,
+      "debut": null,
+      "observation": "Recherché, négatif",
+      "efficacite": null
+     }
+    ],
+    "mode_de_vie": {
+     "qualite_eau": null,
+     "moustiquaire": null,
+     "animal_compagnie": null,
+     "voyages": [],
+     "activites_physiques": [
+      {
+       "nom": "Sédentaire",
+       "frequence": null
+      }
+     ],
+     "addictions": [
+      {
+       "nom": "Tabac",
+       "frequence": "20 cigarettes par jour",
+       "duree": "depuis 25 ans"
+      }
+     ]
+    },
+    "constantes": [
+     {
+      "nom": "Température",
+      "valeur": "36,8",
+      "unite": "°C"
+     },
+     {
+      "nom": "Fréquence cardiaque",
+      "valeur": "94",
+      "unite": "/min"
+     },
+     {
+      "nom": "Tension artérielle (bras droit)",
+      "valeur": "142/86",
+      "unite": "mmHg"
+     },
+     {
+      "nom": "Tension artérielle (bras gauche)",
+      "valeur": "140/86",
+      "unite": "mmHg"
+     },
+     {
+      "nom": "Fréquence respiratoire",
+      "valeur": "20",
+      "unite": "/min"
+     },
+     {
+      "nom": "SpO2",
+      "valeur": "96",
+      "unite": "%"
+     },
+     {
+      "nom": "Poids",
+      "valeur": "82",
+      "unite": "kg"
+     }
+    ],
+    "examen_physique": [
+     {
+      "nom": "Cœur",
+      "resultat": "Bruits réguliers, ni souffle ni frottement"
+     },
+     {
+      "nom": "Poumons",
+      "resultat": "Clairs, pas de crépitants"
+     },
+     {
+      "nom": "Pouls périphériques",
+      "resultat": "Tous présents et symétriques"
+     },
+     {
+      "nom": "Mollets",
+      "resultat": "Souples, indolores"
+     },
+     {
+      "nom": "Palpation du thorax, inspiration, position",
+      "resultat": "Ne modifient pas la douleur"
+     }
+    ],
+    "examens_complementaires": [
+     {
+      "id": "car-001-examen-1",
+      "nom": "ECG 12 dérivations",
+      "resultat": "Sus-décalage de ST de 3 mm en V2-V5, sous-décalage en DII, DIII, aVF",
+      "anatomie": "cœur",
+      "pertinence": "indispensable"
+     },
+     {
+      "id": "car-001-examen-2",
+      "nom": "Troponine de haute sensibilité",
+      "resultat": "Élevée",
+      "anatomie": "cœur, sang",
+      "pertinence": "pertinent"
+     },
+     {
+      "id": "car-001-examen-3",
+      "nom": "Échographie cardiaque",
+      "resultat": "Hypokinésie antérieure",
+      "anatomie": "cœur",
+      "pertinence": "pertinent"
+     },
+     {
+      "id": "car-001-examen-4",
+      "nom": "Créatininémie, hémoglobine, plaquettes",
+      "resultat": "Normales",
+      "anatomie": "sang",
+      "pertinence": "pertinent"
+     },
+     {
+      "id": "car-001-examen-5",
+      "nom": "Épreuve d'effort",
+      "resultat": null,
+      "anatomie": "cœur",
+      "pertinence": "inutile"
+     },
+     {
+      "id": "car-001-examen-6",
+      "nom": "Scanner thoracique",
+      "resultat": null,
+      "anatomie": "thorax",
+      "pertinence": "inutile"
+     },
+     {
+      "id": "car-001-examen-7",
+      "nom": "TDR du paludisme",
+      "resultat": null,
+      "anatomie": "sang",
+      "pertinence": "inutile"
+     }
+    ],
+    "solution": {
+     "diagnostic": "Syndrome coronarien aigu avec sus-décalage du segment ST",
+     "differentiels": [
+      "Dissection aortique",
+      "Embolie pulmonaire",
+      "Péricardite aiguë"
+     ],
+     "indices_cles": [
+      {
+       "id": "car-001-indice-1",
+       "libelle": "Sus-décalage de ST localisé (seuil : 2 mm ou plus en V2-V3 chez l'homme de 40 ans ou plus) avec image en miroir",
+       "poids": [
+        {
+         "hypothese": "Syndrome coronarien aigu avec sus-décalage du segment ST",
+         "valeur": 3
+        },
+        {
+         "hypothese": "Dissection aortique",
+         "valeur": -1
+        },
+        {
+         "hypothese": "Embolie pulmonaire",
+         "valeur": -2
+        },
+        {
+         "hypothese": "Péricardite aiguë",
+         "valeur": -2
+        }
+       ]
+      },
+      {
+       "id": "car-001-indice-2",
+       "libelle": "Douleur en étau vers la mâchoire et le bras",
+       "poids": [
+        {
+         "hypothese": "Syndrome coronarien aigu avec sus-décalage du segment ST",
+         "valeur": 2
+        },
+        {
+         "hypothese": "Dissection aortique",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Embolie pulmonaire",
+         "valeur": -1
+        },
+        {
+         "hypothese": "Péricardite aiguë",
+         "valeur": 0
+        }
+       ]
+      },
+      {
+       "id": "car-001-indice-3",
+       "libelle": "Pas de déchirure brutale, pouls et tensions symétriques",
+       "poids": [
+        {
+         "hypothese": "Syndrome coronarien aigu avec sus-décalage du segment ST",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Dissection aortique",
+         "valeur": -2
+        },
+        {
+         "hypothese": "Embolie pulmonaire",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Péricardite aiguë",
+         "valeur": 0
+        }
+       ]
+      },
+      {
+       "id": "car-001-indice-4",
+       "libelle": "Douleur inchangée par l'inspiration ou la position, pas de frottement",
+       "poids": [
+        {
+         "hypothese": "Syndrome coronarien aigu avec sus-décalage du segment ST",
+         "valeur": 1
+        },
+        {
+         "hypothese": "Dissection aortique",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Embolie pulmonaire",
+         "valeur": -1
+        },
+        {
+         "hypothese": "Péricardite aiguë",
+         "valeur": -2
+        }
+       ]
+      },
+      {
+       "id": "car-001-indice-5",
+       "libelle": "SpO2 96 %, mollets normaux",
+       "poids": [
+        {
+         "hypothese": "Syndrome coronarien aigu avec sus-décalage du segment ST",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Dissection aortique",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Embolie pulmonaire",
+         "valeur": -1
+        },
+        {
+         "hypothese": "Péricardite aiguë",
+         "valeur": 0
+        }
+       ]
+      },
+      {
+       "id": "car-001-indice-6",
+       "libelle": "Tabac, hypertension",
+       "poids": [
+        {
+         "hypothese": "Syndrome coronarien aigu avec sus-décalage du segment ST",
+         "valeur": 1
+        },
+        {
+         "hypothese": "Dissection aortique",
+         "valeur": 1
+        },
+        {
+         "hypothese": "Embolie pulmonaire",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Péricardite aiguë",
+         "valeur": 0
+        }
+       ]
+      }
+     ],
+     "signes_gravite": [
+      "État de choc",
+      "Signes d'insuffisance cardiaque",
+      "Trouble du rythme grave",
+      "Arrêt cardiaque",
+      "Douleur persistante (présente ici)"
+     ],
+     "conduite_a_tenir": [
+      "Surveillance ECG continue, défibrillateur à portée, voie veineuse.",
+      "Aspirine : dose de charge de 150 à 300 mg par la bouche.",
+      "Angioplastie primaire si réalisable dans les 120 min après le diagnostic ; sinon fibrinolyse, débutée dans les 10 min après le diagnostic, si les symptômes datent de moins de 12 h et sans contre-indication. Dans ce scénario, la salle de coronarographie est à plus de 120 min.",
+      "Avec la fibrinolyse : ténectéplase adaptée au poids, aspirine, clopidogrel, énoxaparine. Doses selon le protocole du service.",
+      "Transfert immédiat vers un centre d'angioplastie après la fibrinolyse ; angioplastie de sauvetage si ST diminué de moins de 50 % à 60-90 min ; sinon coronarographie entre 2 et 24 h.",
+      "Pas d'oxygène systématique : seulement si SpO2 inférieure à 90 %. Morphine à envisager si douleur sévère.",
+      "Plus tard : statine à forte dose, arrêt du tabac, échographie avant la sortie."
+     ],
+     "explication": "Syndrome coronarien aigu avec sus-décalage persistant du segment ST, territoire antérieur. L'ECG décide, pas la troponine. Le soulagement par un dérivé nitré ne prouve rien. L'examen physique sert surtout à écarter une dissection, car une fibrinolyse y serait dangereuse. Parmi les signes de gravité recherchés, seule la douleur persistante est présente ici.",
+     "sources": [
+      {
+       "titre": "2023 ESC Guidelines for the management of acute coronary syndromes",
+       "organisme": "ESC",
+       "annee": "2023",
+       "lien": "https://doi.org/10.1093/eurheartj/ehad191"
+      },
+      {
+       "titre": "Péricardite",
+       "organisme": "Manuel MSD",
+       "annee": "avril 2026",
+       "lien": "https://www.msdmanuals.com/fr/professional/troubles-cardiovasculaires/myocardite-et-péricardite/péricardite"
+      },
+      {
+       "titre": "Dissection aortique",
+       "organisme": "Manuel MSD",
+       "annee": "décembre 2024",
+       "lien": "https://www.msdmanuals.com/fr/professional/troubles-cardiovasculaires/maladies-de-l-aorte-et-de-ses-branches/dissection-aortique"
+      },
+      {
+       "titre": "Embolie pulmonaire",
+       "organisme": "Manuel MSD",
+       "annee": "novembre 2024",
+       "lien": "https://www.msdmanuals.com/fr/professional/troubles-pulmonaires/embolie-pulmonaire/embolie-pulmonaire"
+      }
+     ],
+     "aides": [
+      "La douleur dure depuis 2 heures et ne cède pas : le temps compte.",
+      "Un examen doit être fait et lu dans les 10 premières minutes.",
+      "Le segment ST est surélevé dans des dérivations voisines, avec une image inverse à l'opposé. Que se passe-t-il dans l'artère de ce territoire ?",
+      "Le diagnostic retenu est un syndrome coronarien aigu avec sus-décalage du segment ST, dans le territoire antérieur. Une occlusion en cours détruit le muscle à chaque minute. Il faut choisir le moyen de rouvrir l'artère selon le délai de transfert, sans attendre la prise de sang."
+     ]
+    }
+   },
+   "provenance": [
+    {
+     "champ": "donnees_personnelles.age",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "donnees_personnelles.sexe",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "donnees_personnelles.etat_civil",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "donnees_personnelles.profession",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "donnees_personnelles.nombre_enfants",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "donnees_personnelles.groupe_sanguin",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "motif",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "symptomes",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "antecedents_familiaux",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "antecedents_medicaux.allergies",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "antecedents_medicaux.maladies",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "antecedents_medicaux.chirurgies",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "traitements_en_cours",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.qualite_eau",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.moustiquaire",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.animal_compagnie",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.voyages",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.activites_physiques",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.addictions",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "constantes",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "examen_physique",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "examens_complementaires",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "antecedents_medicaux.maladies.1.observation",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "difficulte",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "examens_complementaires.0.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Syndromes coronariens aigus, ESC"
+    },
+    {
+     "champ": "examens_complementaires.1.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Syndromes coronariens aigus, ESC"
+    },
+    {
+     "champ": "examens_complementaires.2.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Syndromes coronariens aigus, ESC"
+    },
+    {
+     "champ": "examens_complementaires.3.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "examens_complementaires.4.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "examens_complementaires.5.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Syndromes coronariens aigus, ESC"
+    },
+    {
+     "champ": "examens_complementaires.6.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.diagnostic",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.differentiels",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.0.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Syndromes coronariens aigus, ESC ; Péricardite, Manuel MSD"
+    },
+    {
+     "champ": "solution.indices_cles.0.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.1.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Syndromes coronariens aigus, ESC"
+    },
+    {
+     "champ": "solution.indices_cles.1.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.2.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Dissection aortique, Manuel MSD"
+    },
+    {
+     "champ": "solution.indices_cles.2.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.3.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Péricardite, Manuel MSD ; Embolie pulmonaire, Manuel MSD"
+    },
+    {
+     "champ": "solution.indices_cles.3.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.4.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.4.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.5.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Dissection aortique, Manuel MSD"
+    },
+    {
+     "champ": "solution.indices_cles.5.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.signes_gravite",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Syndromes coronariens aigus, ESC"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.0",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Syndromes coronariens aigus, ESC"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.1",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Syndromes coronariens aigus, ESC"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.2",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Syndromes coronariens aigus, ESC"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.3",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Syndromes coronariens aigus, ESC"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.4",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Syndromes coronariens aigus, ESC"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.5",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Syndromes coronariens aigus, ESC"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.6",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Syndromes coronariens aigus, ESC"
+    },
+    {
+     "champ": "solution.explication",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Syndromes coronariens aigus, ESC"
+    },
+    {
+     "champ": "solution.aides",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.sources",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    }
+   ],
+   "champs_suspects": [],
+   "historique": [
+    {
+     "version": 1,
+     "date": "2026-12-09T09:00:00.000Z",
+     "auteur": "Équipe pédagogique",
+     "action": "creation",
+     "commentaire": "Cas fictif rédigé pour la démonstration."
+    },
+    {
+     "version": 2,
+     "date": "2026-12-11T14:20:00.000Z",
+     "auteur": "Équipe pédagogique",
+     "action": "correction",
+     "commentaire": "Contre-indications et doses de la fibrinolyse renvoyées au protocole du service."
+    },
+    {
+     "version": 3,
+     "date": "2026-12-17T11:45:00.000Z",
+     "auteur": "Expert de démonstration",
+     "action": "validation",
+     "commentaire": "Validation simulée : relecture médicale à faire avant diffusion."
+    }
+   ],
+   "conduites_leurres": [
+    "Attendre le résultat de la troponine avant de décider de rouvrir l'artère.",
+    "Donner un dérivé nitré et retenir le diagnostic si la douleur est soulagée.",
+    "Programmer une épreuve d'effort pour confirmer le diagnostic.",
+    "Faire un scanner thoracique avant tout traitement, sans signe de dissection."
+   ],
+   "synonymes_diagnostic": [
+    "Syndrome coronarien aigu avec sus-décalage persistant du segment ST, territoire antérieur",
+    "Syndrome coronarien aigu avec sus-décalage de ST",
+    "SCA avec sus-décalage de ST",
+    "SCA ST+",
+    "STEMI",
+    "Infarctus du myocarde",
+    "Infarctus du myocarde avec sus-décalage de ST",
+    "Infarctus antérieur"
+   ]
+  },
+  {
+   "id": "cas-car-002",
+   "code": "CAR-002",
+   "fictif": true,
+   "statut": "valide",
+   "specialite_id": "cardiologie",
+   "pathologie": "Insuffisance cardiaque",
+   "difficulte": 2,
+   "motif": "Essoufflement qui augmente depuis 6 semaines",
+   "champs_suspects_restants": 0,
+   "rubriques_manquantes": [],
+   "modifie_le": "2026-12-18T16:30:00.000Z",
+   "version": 2,
+   "contenu": {
+    "motif": "Essoufflement qui augmente depuis 6 semaines",
+    "donnees_personnelles": {
+     "age": "60-69 ans",
+     "sexe": "Féminin",
+     "etat_civil": null,
+     "profession": null,
+     "nombre_enfants": null,
+     "groupe_sanguin": null
+    },
+    "symptomes": [
+     {
+      "nom": "Essoufflement",
+      "localisation": "thorax",
+      "debut": "il y a 6 semaines",
+      "frequence": "quotidien",
+      "duree": "quelques minutes",
+      "evolution": "aggravation",
+      "activite_declenchante": "marche de 50 m, un étage",
+      "degre": "modéré à sévère"
+     },
+     {
+      "nom": "Essoufflement couché (2 oreillers)",
+      "localisation": "thorax",
+      "debut": "il y a 2 semaines",
+      "frequence": "chaque nuit",
+      "duree": "jusqu'au redressement",
+      "evolution": "aggravation",
+      "activite_declenchante": "position allongée",
+      "degre": "modéré"
+     },
+     {
+      "nom": "Gonflement des chevilles",
+      "localisation": "deux membres inférieurs",
+      "debut": "il y a 4 semaines",
+      "frequence": "quotidien",
+      "duree": "toute la journée",
+      "evolution": "aggravation",
+      "activite_declenchante": "station debout",
+      "degre": "modéré"
+     },
+     {
+      "nom": "Fatigue",
+      "localisation": "générale",
+      "debut": "il y a 6 semaines",
+      "frequence": "quotidienne",
+      "duree": "continue",
+      "evolution": "aggravation",
+      "activite_declenchante": "effort",
+      "degre": "modéré"
+     },
+     {
+      "nom": "Toux nocturne sèche",
+      "localisation": "thorax",
+      "debut": "il y a 2 semaines",
+      "frequence": "la nuit",
+      "duree": "brève",
+      "evolution": "stable",
+      "activite_declenchante": "position allongée",
+      "degre": "léger"
+     }
+    ],
+    "antecedents_familiaux": "Mère hypertendue",
+    "antecedents_medicaux": {
+     "allergies": [],
+     "maladies": [
+      {
+       "nom": "Hypertension artérielle",
+       "periode": "depuis 15 ans",
+       "observation": "Suivi irrégulier",
+       "traitement": null,
+       "traitement_duree": null,
+       "traitement_posologie": null
+      },
+      {
+       "nom": "Arthrose des genoux",
+       "periode": null,
+       "observation": null,
+       "traitement": null,
+       "traitement_duree": null,
+       "traitement_posologie": null
+      },
+      {
+       "nom": "Pas d'asthme",
+       "periode": null,
+       "observation": "Recherché, négatif",
+       "traitement": null,
+       "traitement_duree": null,
+       "traitement_posologie": null
+      }
+     ],
+     "chirurgies": [],
+     "obstetricaux": null
+    },
+    "traitements_en_cours": [
+     {
+      "nom": "Hydrochlorothiazide 25 mg par jour",
+      "mode_transmission": null,
+      "debut": null,
+      "observation": null,
+      "efficacite": null
+     },
+     {
+      "nom": "Ibuprofène",
+      "mode_transmission": null,
+      "debut": "il y a 2 mois",
+      "observation": "Acheté sans ordonnance, pris presque chaque jour",
+      "efficacite": null
+     }
+    ],
+    "mode_de_vie": {
+     "qualite_eau": "Eau du robinet ; alimentation salée",
+     "moustiquaire": null,
+     "animal_compagnie": null,
+     "voyages": [
+      {
+       "lieu": "Aucun voyage",
+       "frequence": null,
+       "duree": null
+      }
+     ],
+     "activites_physiques": [],
+     "addictions": [
+      {
+       "nom": "Pas de tabac",
+       "frequence": "jamais fumé",
+       "duree": null
+      }
+     ]
+    },
+    "constantes": [
+     {
+      "nom": "Température",
+      "valeur": "36,7",
+      "unite": "°C"
+     },
+     {
+      "nom": "Fréquence cardiaque",
+      "valeur": "96",
+      "unite": "/min, régulière"
+     },
+     {
+      "nom": "Tension artérielle",
+      "valeur": "148/92",
+      "unite": "mmHg"
+     },
+     {
+      "nom": "Fréquence respiratoire",
+      "valeur": "22",
+      "unite": "/min"
+     },
+     {
+      "nom": "SpO2",
+      "valeur": "94",
+      "unite": "%"
+     },
+     {
+      "nom": "Poids",
+      "valeur": "71",
+      "unite": "kg"
+     },
+     {
+      "nom": "Prise de poids",
+      "valeur": "4",
+      "unite": "kg en 3 semaines"
+     }
+    ],
+    "examen_physique": [
+     {
+      "nom": "Veines jugulaires",
+      "resultat": "Turgescentes, reflux hépatojugulaire présent"
+     },
+     {
+      "nom": "Cœur",
+      "resultat": "Bruit de galop, choc de pointe dévié vers la gauche"
+     },
+     {
+      "nom": "Poumons",
+      "resultat": "Crépitants aux deux bases"
+     },
+     {
+      "nom": "Membres inférieurs",
+      "resultat": "Œdèmes symétriques prenant le godet jusqu'à mi-jambe"
+     },
+     {
+      "nom": "Abdomen",
+      "resultat": "Foie sensible, débordant de 2 cm ; pas d'ascite"
+     },
+     {
+      "nom": "Paupières, conjonctives",
+      "resultat": "Pas de gonflement, pas de pâleur"
+     }
+    ],
+    "examens_complementaires": [
+     {
+      "id": "car-002-examen-1",
+      "nom": "ECG",
+      "resultat": "Rythme sinusal, hypertrophie ventriculaire gauche",
+      "anatomie": "cœur",
+      "pertinence": "indispensable"
+     },
+     {
+      "id": "car-002-examen-2",
+      "nom": "NT-proBNP",
+      "resultat": "3 850 pg/mL",
+      "anatomie": "sang",
+      "pertinence": "indispensable"
+     },
+     {
+      "id": "car-002-examen-3",
+      "nom": "Échographie cardiaque",
+      "resultat": "FEVG 32 %, ventricule gauche dilaté, pas de valvulopathie sévère",
+      "anatomie": "cœur",
+      "pertinence": "indispensable"
+     },
+     {
+      "id": "car-002-examen-4",
+      "nom": "Radiographie du thorax",
+      "resultat": "Gros cœur, petits épanchements bilatéraux",
+      "anatomie": "thorax",
+      "pertinence": "indispensable"
+     },
+     {
+      "id": "car-002-examen-5",
+      "nom": "Ionogramme, créatinine, hémogramme",
+      "resultat": "K 4,3 mmol/L ; créatinine 98 µmol/L ; Hb 12,4 g/dL",
+      "anatomie": "sang, rein",
+      "pertinence": "indispensable"
+     },
+     {
+      "id": "car-002-examen-6",
+      "nom": "Glycémie, TSH, lipides, ferritine",
+      "resultat": "Sans anomalie notable",
+      "anatomie": "sang",
+      "pertinence": "pertinent"
+     },
+     {
+      "id": "car-002-examen-7",
+      "nom": "Protéinurie à la bandelette",
+      "resultat": "Négative",
+      "anatomie": "urines",
+      "pertinence": "pertinent"
+     },
+     {
+      "id": "car-002-examen-8",
+      "nom": "Sérodiagnostic de Widal",
+      "resultat": null,
+      "anatomie": "sang",
+      "pertinence": "inutile"
+     },
+     {
+      "id": "car-002-examen-9",
+      "nom": "Scanner cérébral",
+      "resultat": null,
+      "anatomie": "système nerveux",
+      "pertinence": "inutile"
+     }
+    ],
+    "solution": {
+     "diagnostic": "Insuffisance cardiaque à fraction d'éjection réduite",
+     "differentiels": [
+      "Syndrome néphrotique",
+      "Bronchopneumopathie chronique obstructive (BPCO)",
+      "Embolie pulmonaire",
+      "Cirrhose décompensée"
+     ],
+     "indices_cles": [
+      {
+       "id": "car-002-indice-1",
+       "libelle": "FEVG 32 %",
+       "poids": [
+        {
+         "hypothese": "Insuffisance cardiaque à fraction d'éjection réduite",
+         "valeur": 3
+        },
+        {
+         "hypothese": "Syndrome néphrotique",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Bronchopneumopathie chronique obstructive (BPCO)",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Embolie pulmonaire",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Cirrhose décompensée",
+         "valeur": 0
+        }
+       ]
+      },
+      {
+       "id": "car-002-indice-2",
+       "libelle": "NT-proBNP 3 850 pg/mL",
+       "poids": [
+        {
+         "hypothese": "Insuffisance cardiaque à fraction d'éjection réduite",
+         "valeur": 2
+        },
+        {
+         "hypothese": "Syndrome néphrotique",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Bronchopneumopathie chronique obstructive (BPCO)",
+         "valeur": -1
+        },
+        {
+         "hypothese": "Embolie pulmonaire",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Cirrhose décompensée",
+         "valeur": 0
+        }
+       ]
+      },
+      {
+       "id": "car-002-indice-3",
+       "libelle": "Turgescence jugulaire, reflux, galop",
+       "poids": [
+        {
+         "hypothese": "Insuffisance cardiaque à fraction d'éjection réduite",
+         "valeur": 3
+        },
+        {
+         "hypothese": "Syndrome néphrotique",
+         "valeur": -2
+        },
+        {
+         "hypothese": "Bronchopneumopathie chronique obstructive (BPCO)",
+         "valeur": -1
+        },
+        {
+         "hypothese": "Embolie pulmonaire",
+         "valeur": 1
+        },
+        {
+         "hypothese": "Cirrhose décompensée",
+         "valeur": -2
+        }
+       ]
+      },
+      {
+       "id": "car-002-indice-4",
+       "libelle": "Essoufflement couché",
+       "poids": [
+        {
+         "hypothese": "Insuffisance cardiaque à fraction d'éjection réduite",
+         "valeur": 2
+        },
+        {
+         "hypothese": "Syndrome néphrotique",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Bronchopneumopathie chronique obstructive (BPCO)",
+         "valeur": -1
+        },
+        {
+         "hypothese": "Embolie pulmonaire",
+         "valeur": -1
+        },
+        {
+         "hypothese": "Cirrhose décompensée",
+         "valeur": 0
+        }
+       ]
+      },
+      {
+       "id": "car-002-indice-5",
+       "libelle": "Œdèmes des deux jambes",
+       "poids": [
+        {
+         "hypothese": "Insuffisance cardiaque à fraction d'éjection réduite",
+         "valeur": 1
+        },
+        {
+         "hypothese": "Syndrome néphrotique",
+         "valeur": 2
+        },
+        {
+         "hypothese": "Bronchopneumopathie chronique obstructive (BPCO)",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Embolie pulmonaire",
+         "valeur": -1
+        },
+        {
+         "hypothese": "Cirrhose décompensée",
+         "valeur": 2
+        }
+       ]
+      },
+      {
+       "id": "car-002-indice-6",
+       "libelle": "Protéinurie négative",
+       "poids": [
+        {
+         "hypothese": "Insuffisance cardiaque à fraction d'éjection réduite",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Syndrome néphrotique",
+         "valeur": -3
+        },
+        {
+         "hypothese": "Bronchopneumopathie chronique obstructive (BPCO)",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Embolie pulmonaire",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Cirrhose décompensée",
+         "valeur": 0
+        }
+       ]
+      },
+      {
+       "id": "car-002-indice-7",
+       "libelle": "Jamais fumé, pas de toux grasse ancienne",
+       "poids": [
+        {
+         "hypothese": "Insuffisance cardiaque à fraction d'éjection réduite",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Syndrome néphrotique",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Bronchopneumopathie chronique obstructive (BPCO)",
+         "valeur": -2
+        },
+        {
+         "hypothese": "Embolie pulmonaire",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Cirrhose décompensée",
+         "valeur": 0
+        }
+       ]
+      },
+      {
+       "id": "car-002-indice-8",
+       "libelle": "Installation en 6 semaines",
+       "poids": [
+        {
+         "hypothese": "Insuffisance cardiaque à fraction d'éjection réduite",
+         "valeur": 1
+        },
+        {
+         "hypothese": "Syndrome néphrotique",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Bronchopneumopathie chronique obstructive (BPCO)",
+         "valeur": -1
+        },
+        {
+         "hypothese": "Embolie pulmonaire",
+         "valeur": -2
+        },
+        {
+         "hypothese": "Cirrhose décompensée",
+         "valeur": 0
+        }
+       ]
+      },
+      {
+       "id": "car-002-indice-9",
+       "libelle": "Ni ictère ni ascite",
+       "poids": [
+        {
+         "hypothese": "Insuffisance cardiaque à fraction d'éjection réduite",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Syndrome néphrotique",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Bronchopneumopathie chronique obstructive (BPCO)",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Embolie pulmonaire",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Cirrhose décompensée",
+         "valeur": -2
+        }
+       ]
+      }
+     ],
+     "signes_gravite": [
+      "Détresse respiratoire",
+      "SpO2 inférieure à 90 %",
+      "Pression artérielle systolique inférieure à 90 mmHg",
+      "Fréquence cardiaque supérieure à 130 ou inférieure à 40/min",
+      "Fréquence respiratoire supérieure à 30/min",
+      "Confusion",
+      "Douleur thoracique"
+     ],
+     "conduite_a_tenir": [
+      "Arrêter l'ibuprofène : les anti-inflammatoires ne sont pas recommandés dans cette maladie, ils l'aggravent.",
+      "Réduire la congestion : furosémide par voie orale, 20 mg par jour au départ, à adapter, puis à réduire quand les œdèmes diminuent. Réévaluer l'hydrochlorothiazide.",
+      "Traitement de fond recommandé si FEVG de 40 % ou moins : inhibiteur de l'enzyme de conversion, bêtabloquant, antagoniste des récepteurs minéralocorticoïdes, dapagliflozine ou empagliflozine.",
+      "Exemple de début : énalapril 2,5 mg par jour, puis bisoprolol 1,25 mg par jour après au moins 2 semaines de stabilité, sans contre-indication.",
+      "Surveiller tension, potassium et créatinine à chaque augmentation.",
+      "Moins de sel, activité physique adaptée, consultation de cardiologie.",
+      "Hospitaliser si un signe de gravité apparaît."
+     ],
+     "explication": "Insuffisance cardiaque à fraction d'éjection réduite (FEVG de 40 % ou moins), congestive, classe III de la NYHA, probablement d'origine hypertensive, décompensée par un anti-inflammatoire. Une origine coronaire reste à rechercher. L'essoufflement et les œdèmes sont fréquents dans plusieurs maladies ; ce sont les signes jugulaires, le galop et l'essoufflement couché qui orientent vers le cœur. L'échographie confirme et classe. L'interrogatoire sur les médicaments sans ordonnance donne la cause évitable de l'aggravation. Ici, tous les signes de gravité recherchés sont négatifs.",
+     "sources": [
+      {
+       "titre": "Embolie pulmonaire",
+       "organisme": "Manuel MSD",
+       "annee": "novembre 2024",
+       "lien": "https://www.msdmanuals.com/fr/professional/troubles-pulmonaires/embolie-pulmonaire/embolie-pulmonaire"
+      },
+      {
+       "titre": "2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure",
+       "organisme": "ESC",
+       "annee": "2021",
+       "lien": "https://www.heartfailurematters.org/wp-content/uploads/2022/05/ESC-Heart-Failure-Guidelines-2021.pdf"
+      },
+      {
+       "titre": "Clinical guidelines: Chronic heart failure",
+       "organisme": "MSF",
+       "annee": "date non relevée",
+       "lien": "https://medicalguidelines.msf.org/en/viewport/CG/english/chronic-heart-failure-35654120.html"
+      },
+      {
+       "titre": "Revue générale des syndromes néphrotiques",
+       "organisme": "Manuel MSD",
+       "annee": "avril 2025",
+       "lien": "https://www.msdmanuals.com/fr/professional/néphrologie/maladies-glomérulaires/revue-générale-des-syndromes-néphrotiques"
+      },
+      {
+       "titre": "Bronchopneumopathie chronique obstructive (BPCO)",
+       "organisme": "Manuel MSD",
+       "annee": "mai 2024",
+       "lien": "https://www.msdmanuals.com/fr/professional/pneumologie/bronchopneumopathie-chronique-obstructive-bpco-et-troubles-apparentés/bronchopneumopathie-chronique-obstructive-bpco"
+      },
+      {
+       "titre": "Cirrhose",
+       "organisme": "Manuel MSD",
+       "annee": "mars 2026",
+       "lien": "https://www.msdmanuals.com/fr/professional/troubles-hépatiques-et-biliaires/fibrose-et-cirrhose/cirrhose"
+      },
+      {
+       "titre": "Clinical guidelines: Acute heart failure (acute pulmonary oedema)",
+       "organisme": "MSF",
+       "annee": "avril 2021",
+       "lien": "https://medicalguidelines.msf.org/en/viewport/CG/english/acute-heart-failure-acute-pulmonary-oedema-35654125.html"
+      }
+     ],
+     "aides": [
+      "Dans quelle position la patiente dort-elle, et depuis quand ?",
+      "Examinez le cou et écoutez le cœur ; demandez aussi ce qu'elle prend sans ordonnance.",
+      "Les œdèmes seuls n'orientent pas. Associés aux jugulaires gonflées et au galop, que disent-ils de la pompe ? Quel examen la mesure ?",
+      "Le diagnostic retenu est une insuffisance cardiaque à fraction d'éjection réduite. La pompe éjecte 32 % au lieu d'au moins 50 %, le sang s'accumule en amont : poumons, foie, jambes. Un médicament pris récemment, sans ordonnance, est connu pour aggraver cette maladie."
+     ]
+    }
+   },
+   "provenance": [
+    {
+     "champ": "donnees_personnelles.age",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "donnees_personnelles.sexe",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "donnees_personnelles.etat_civil",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "donnees_personnelles.profession",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "donnees_personnelles.nombre_enfants",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "donnees_personnelles.groupe_sanguin",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "motif",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "symptomes",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "antecedents_familiaux",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "antecedents_medicaux.allergies",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "antecedents_medicaux.maladies",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "antecedents_medicaux.chirurgies",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "antecedents_medicaux.obstetricaux",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "traitements_en_cours",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.qualite_eau",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.moustiquaire",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.animal_compagnie",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.voyages",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.activites_physiques",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.addictions",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "constantes",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "examen_physique",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "examens_complementaires",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "difficulte",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "examens_complementaires.0.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Insuffisance cardiaque, ESC"
+    },
+    {
+     "champ": "examens_complementaires.1.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Insuffisance cardiaque, ESC"
+    },
+    {
+     "champ": "examens_complementaires.2.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Insuffisance cardiaque, ESC ; Insuffisance cardiaque chronique, MSF"
+    },
+    {
+     "champ": "examens_complementaires.3.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Insuffisance cardiaque, ESC ; Insuffisance cardiaque chronique, MSF"
+    },
+    {
+     "champ": "examens_complementaires.4.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Insuffisance cardiaque, ESC ; Insuffisance cardiaque chronique, MSF"
+    },
+    {
+     "champ": "examens_complementaires.5.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Insuffisance cardiaque, ESC"
+    },
+    {
+     "champ": "examens_complementaires.6.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "examens_complementaires.7.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "examens_complementaires.8.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.diagnostic",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Insuffisance cardiaque, ESC"
+    },
+    {
+     "champ": "solution.differentiels",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.0.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Insuffisance cardiaque, ESC"
+    },
+    {
+     "champ": "solution.indices_cles.0.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.1.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Insuffisance cardiaque, ESC"
+    },
+    {
+     "champ": "solution.indices_cles.1.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.2.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Insuffisance cardiaque, ESC"
+    },
+    {
+     "champ": "solution.indices_cles.2.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.3.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Insuffisance cardiaque, ESC"
+    },
+    {
+     "champ": "solution.indices_cles.3.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.4.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Insuffisance cardiaque, ESC ; Syndromes néphrotiques, Manuel MSD"
+    },
+    {
+     "champ": "solution.indices_cles.4.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.5.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Syndromes néphrotiques, Manuel MSD"
+    },
+    {
+     "champ": "solution.indices_cles.5.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.6.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "BPCO, Manuel MSD"
+    },
+    {
+     "champ": "solution.indices_cles.6.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.7.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Embolie pulmonaire, Manuel MSD"
+    },
+    {
+     "champ": "solution.indices_cles.7.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.8.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Cirrhose, Manuel MSD"
+    },
+    {
+     "champ": "solution.indices_cles.8.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.signes_gravite",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Insuffisance cardiaque aiguë, MSF"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.0",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Insuffisance cardiaque, ESC"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.1",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Insuffisance cardiaque chronique, MSF"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.2",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Insuffisance cardiaque, ESC"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.3",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Insuffisance cardiaque chronique, MSF"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.4",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Insuffisance cardiaque chronique, MSF"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.5",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Insuffisance cardiaque chronique, MSF"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.6",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.explication",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Insuffisance cardiaque, ESC"
+    },
+    {
+     "champ": "solution.aides",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.sources",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    }
+   ],
+   "champs_suspects": [],
+   "historique": [
+    {
+     "version": 1,
+     "date": "2026-12-10T08:50:00.000Z",
+     "auteur": "Équipe pédagogique",
+     "action": "creation",
+     "commentaire": "Cas fictif rédigé pour la démonstration. Suivi ambulatoire ou hospitalisation à trancher ; origine hypertensive supposée."
+    },
+    {
+     "version": 2,
+     "date": "2026-12-18T16:30:00.000Z",
+     "auteur": "Expert de démonstration",
+     "action": "validation",
+     "commentaire": "Validation simulée : relecture médicale à faire avant diffusion."
+    }
+   ],
+   "conduites_leurres": [
+    "Poursuivre l'ibuprofène pour soulager l'arthrose.",
+    "Débuter d'emblée l'énalapril et le bisoprolol à forte dose, le même jour.",
+    "Conclure sur les seuls œdèmes des jambes, sans échographie cardiaque.",
+    "Demander un scanner cérébral dans le bilan initial."
+   ],
+   "synonymes_diagnostic": [
+    "Insuffisance cardiaque",
+    "Insuffisance cardiaque congestive",
+    "Insuffisance cardiaque à FEVG réduite",
+    "Insuffisance cardiaque décompensée",
+    "Décompensation cardiaque"
+   ]
+  },
+  {
+   "id": "cas-car-003",
+   "code": "CAR-003",
+   "fictif": true,
+   "statut": "a_verifier",
+   "specialite_id": "cardiologie",
+   "pathologie": "Urgence hypertensive",
+   "difficulte": 3,
+   "motif": "Céphalées intenses, vision trouble, puis confusion et convulsion",
+   "champs_suspects_restants": 0,
+   "rubriques_manquantes": [
+    "antecedents_familiaux"
+   ],
+   "modifie_le": "2026-12-22T09:35:00.000Z",
+   "version": 2,
+   "contenu": {
+    "motif": "Céphalées intenses, vision trouble, puis confusion et convulsion",
+    "donnees_personnelles": {
+     "age": "40-49 ans",
+     "sexe": "Féminin",
+     "etat_civil": null,
+     "profession": null,
+     "nombre_enfants": null,
+     "groupe_sanguin": null
+    },
+    "symptomes": [
+     {
+      "nom": "Céphalées",
+      "localisation": "toute la tête",
+      "debut": "il y a 2 jours",
+      "frequence": "continues",
+      "duree": "2 jours",
+      "evolution": "aggravation progressive",
+      "activite_declenchante": "aucune",
+      "degre": "sévère"
+     },
+     {
+      "nom": "Vision trouble",
+      "localisation": "deux yeux",
+      "debut": "il y a 1 jour",
+      "frequence": "continue",
+      "duree": "1 jour",
+      "evolution": "aggravation",
+      "activite_declenchante": "aucune",
+      "degre": "modéré"
+     },
+     {
+      "nom": "Vomissements",
+      "localisation": "abdomen",
+      "debut": "il y a 1 jour",
+      "frequence": "3 épisodes",
+      "duree": "brefs",
+      "evolution": "stable",
+      "activite_declenchante": "aucune",
+      "degre": "modéré"
+     },
+     {
+      "nom": "Somnolence, confusion",
+      "localisation": "général",
+      "debut": "il y a 6 h",
+      "frequence": "continue",
+      "duree": "6 h",
+      "evolution": "aggravation",
+      "activite_declenchante": "aucune",
+      "degre": "sévère"
+     },
+     {
+      "nom": "Convulsion généralisée",
+      "localisation": "corps entier",
+      "debut": "il y a 1 h",
+      "frequence": "1 épisode",
+      "duree": "2 min",
+      "evolution": "résolue",
+      "activite_declenchante": "aucune",
+      "degre": "sévère"
+     }
+    ],
+    "antecedents_familiaux": null,
+    "antecedents_medicaux": {
+     "allergies": [],
+     "maladies": [
+      {
+       "nom": "Hypertension artérielle",
+       "periode": "connue depuis 6 ans",
+       "observation": null,
+       "traitement": null,
+       "traitement_duree": null,
+       "traitement_posologie": null
+      },
+      {
+       "nom": "Pas d'épilepsie",
+       "periode": null,
+       "observation": "Recherché, négatif",
+       "traitement": null,
+       "traitement_duree": null,
+       "traitement_posologie": null
+      },
+      {
+       "nom": "Pas d'asthme",
+       "periode": null,
+       "observation": "Recherché, négatif",
+       "traitement": null,
+       "traitement_duree": null,
+       "traitement_posologie": null
+      }
+     ],
+     "chirurgies": [],
+     "obstetricaux": null
+    },
+    "traitements_en_cours": [
+     {
+      "nom": "Amlodipine",
+      "mode_transmission": null,
+      "debut": null,
+      "observation": "Arrêté depuis 3 semaines ; accès irrégulier aux médicaments",
+      "efficacite": null
+     },
+     {
+      "nom": "Hydrochlorothiazide",
+      "mode_transmission": null,
+      "debut": null,
+      "observation": "Arrêté depuis 3 semaines ; accès irrégulier aux médicaments",
+      "efficacite": null
+     },
+     {
+      "nom": "Ni corticoïde ni anti-inflammatoire",
+      "mode_transmission": null,
+      "debut": null,
+      "observation": "Recherché, négatif",
+      "efficacite": null
+     }
+    ],
+    "mode_de_vie": {
+     "qualite_eau": "Eau du robinet",
+     "moustiquaire": "Utilisée",
+     "animal_compagnie": null,
+     "voyages": [],
+     "activites_physiques": [],
+     "addictions": []
+    },
+    "constantes": [
+     {
+      "nom": "Température",
+      "valeur": "37,1",
+      "unite": "°C"
+     },
+     {
+      "nom": "Fréquence cardiaque",
+      "valeur": "88",
+      "unite": "/min"
+     },
+     {
+      "nom": "Tension artérielle (aux deux bras, confirmée deux fois)",
+      "valeur": "232/138",
+      "unite": "mmHg"
+     },
+     {
+      "nom": "Tension moyenne calculée",
+      "valeur": "169",
+      "unite": "mmHg"
+     },
+     {
+      "nom": "Fréquence respiratoire",
+      "valeur": "18",
+      "unite": "/min"
+     },
+     {
+      "nom": "SpO2",
+      "valeur": "97",
+      "unite": "%"
+     },
+     {
+      "nom": "Poids",
+      "valeur": "76",
+      "unite": "kg"
+     }
+    ],
+    "examen_physique": [
+     {
+      "nom": "Conscience",
+      "resultat": "Somnolente, désorientée, Glasgow 13/15"
+     },
+     {
+      "nom": "Neurologique",
+      "resultat": "Pas de déficit moteur, visage symétrique, nuque souple"
+     },
+     {
+      "nom": "Fond d'œil",
+      "resultat": "Hémorragies, nodules cotonneux, œdème papillaire des deux côtés"
+     },
+     {
+      "nom": "Cœur, poumons",
+      "resultat": "Pas de souffle, pas de crépitants"
+     },
+     {
+      "nom": "Pouls",
+      "resultat": "Symétriques"
+     }
+    ],
+    "examens_complementaires": [
+     {
+      "id": "car-003-examen-1",
+      "nom": "Scanner cérébral sans injection",
+      "resultat": "Ni hémorragie ni infarctus ; hypodensités postérieures symétriques",
+      "anatomie": "système nerveux",
+      "pertinence": "indispensable"
+     },
+     {
+      "id": "car-003-examen-2",
+      "nom": "Glycémie au doigt",
+      "resultat": "5,9 mmol/L",
+      "anatomie": "sang",
+      "pertinence": "indispensable"
+     },
+     {
+      "id": "car-003-examen-3",
+      "nom": "ECG",
+      "resultat": "Hypertrophie ventriculaire gauche, pas d'ischémie",
+      "anatomie": "cœur",
+      "pertinence": "indispensable"
+     },
+     {
+      "id": "car-003-examen-4",
+      "nom": "Créatinine, ionogramme",
+      "resultat": "Créatinine 168 µmol/L ; K 3,3 mmol/L",
+      "anatomie": "rein, sang",
+      "pertinence": "indispensable"
+     },
+     {
+      "id": "car-003-examen-5",
+      "nom": "Analyse d'urines",
+      "resultat": "Protéines ++, quelques globules rouges",
+      "anatomie": "rein",
+      "pertinence": "indispensable"
+     },
+     {
+      "id": "car-003-examen-6",
+      "nom": "Hémogramme, frottis (schizocytes)",
+      "resultat": "Plaquettes 190 000/µL, pas de schizocyte",
+      "anatomie": "sang",
+      "pertinence": "pertinent"
+     },
+     {
+      "id": "car-003-examen-7",
+      "nom": "Test de grossesse",
+      "resultat": "Négatif",
+      "anatomie": "urines",
+      "pertinence": "pertinent"
+     },
+     {
+      "id": "car-003-examen-8",
+      "nom": "Sérodiagnostic de Widal",
+      "resultat": null,
+      "anatomie": "sang",
+      "pertinence": "inutile"
+     },
+     {
+      "id": "car-003-examen-9",
+      "nom": "Épreuve d'effort",
+      "resultat": null,
+      "anatomie": "cœur",
+      "pertinence": "inutile"
+     }
+    ],
+    "solution": {
+     "diagnostic": "Encéphalopathie hypertensive",
+     "differentiels": [
+      "AVC ischémique",
+      "Hémorragie intracérébrale",
+      "Hémorragie sous-arachnoïdienne",
+      "Crise hypertensive simple"
+     ],
+     "indices_cles": [
+      {
+       "id": "car-003-indice-1",
+       "libelle": "232/138 mmHg et souffrance d'organes",
+       "poids": [
+        {
+         "hypothese": "Encéphalopathie hypertensive",
+         "valeur": 3
+        },
+        {
+         "hypothese": "AVC ischémique",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Hémorragie intracérébrale",
+         "valeur": 1
+        },
+        {
+         "hypothese": "Hémorragie sous-arachnoïdienne",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Crise hypertensive simple",
+         "valeur": -3
+        }
+       ]
+      },
+      {
+       "id": "car-003-indice-2",
+       "libelle": "Confusion et convulsion sans déficit focal",
+       "poids": [
+        {
+         "hypothese": "Encéphalopathie hypertensive",
+         "valeur": 2
+        },
+        {
+         "hypothese": "AVC ischémique",
+         "valeur": -2
+        },
+        {
+         "hypothese": "Hémorragie intracérébrale",
+         "valeur": -2
+        },
+        {
+         "hypothese": "Hémorragie sous-arachnoïdienne",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Crise hypertensive simple",
+         "valeur": -3
+        }
+       ]
+      },
+      {
+       "id": "car-003-indice-3",
+       "libelle": "Installation progressive en 2 jours",
+       "poids": [
+        {
+         "hypothese": "Encéphalopathie hypertensive",
+         "valeur": 1
+        },
+        {
+         "hypothese": "AVC ischémique",
+         "valeur": -2
+        },
+        {
+         "hypothese": "Hémorragie intracérébrale",
+         "valeur": -2
+        },
+        {
+         "hypothese": "Hémorragie sous-arachnoïdienne",
+         "valeur": -3
+        },
+        {
+         "hypothese": "Crise hypertensive simple",
+         "valeur": 0
+        }
+       ]
+      },
+      {
+       "id": "car-003-indice-4",
+       "libelle": "Hémorragies et œdème papillaire au fond d'œil",
+       "poids": [
+        {
+         "hypothese": "Encéphalopathie hypertensive",
+         "valeur": 2
+        },
+        {
+         "hypothese": "AVC ischémique",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Hémorragie intracérébrale",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Hémorragie sous-arachnoïdienne",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Crise hypertensive simple",
+         "valeur": -3
+        }
+       ]
+      },
+      {
+       "id": "car-003-indice-5",
+       "libelle": "Scanner sans hémorragie",
+       "poids": [
+        {
+         "hypothese": "Encéphalopathie hypertensive",
+         "valeur": 1
+        },
+        {
+         "hypothese": "AVC ischémique",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Hémorragie intracérébrale",
+         "valeur": -3
+        },
+        {
+         "hypothese": "Hémorragie sous-arachnoïdienne",
+         "valeur": -2
+        },
+        {
+         "hypothese": "Crise hypertensive simple",
+         "valeur": 0
+        }
+       ]
+      },
+      {
+       "id": "car-003-indice-6",
+       "libelle": "Protéinurie et créatinine élevée",
+       "poids": [
+        {
+         "hypothese": "Encéphalopathie hypertensive",
+         "valeur": 1
+        },
+        {
+         "hypothese": "AVC ischémique",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Hémorragie intracérébrale",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Hémorragie sous-arachnoïdienne",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Crise hypertensive simple",
+         "valeur": -2
+        }
+       ]
+      },
+      {
+       "id": "car-003-indice-7",
+       "libelle": "Arrêt du traitement depuis 3 semaines",
+       "poids": [
+        {
+         "hypothese": "Encéphalopathie hypertensive",
+         "valeur": 1
+        },
+        {
+         "hypothese": "AVC ischémique",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Hémorragie intracérébrale",
+         "valeur": 1
+        },
+        {
+         "hypothese": "Hémorragie sous-arachnoïdienne",
+         "valeur": 0
+        },
+        {
+         "hypothese": "Crise hypertensive simple",
+         "valeur": 1
+        }
+       ]
+      }
+     ],
+     "signes_gravite": [
+      "Obnubilation",
+      "Convulsion",
+      "Vomissements avec céphalées intenses",
+      "Atteinte rénale et rétinienne"
+     ],
+     "conduite_a_tenir": [
+      "Soins intensifs, surveillance continue, voie veineuse.",
+      "Labétalol intraveineux (pas d'asthme ici) : 20 mg en au moins 1 min, à renouveler après 10 min si besoin, puis 40 mg toutes les 10 min jusqu'à l'objectif, 300 mg au maximum. Autre premier choix : nicardipine.",
+      "Objectif de baisse : les deux sources lues diffèrent sur le rythme. MSF : baisse de 10 à 15 % la première heure, pas plus de 25 % en 24 h. ESC : baisse immédiate de 20 à 25 % de la tension moyenne, soit ici environ 127 à 135 mmHg. Suivre le protocole du service.",
+      "Pas de nifédipine à courte durée d'action : chute trop rapide. Une baisse excessive est associée à des AVC et des décès.",
+      "Traiter une nouvelle convulsion ; surveiller potassium et fonction rénale.",
+      "Ensuite : reprise d'un traitement oral, recherche d'une cause rénale ou rénovasculaire, travail sur l'accès aux médicaments et l'observance."
+     ],
+     "explication": "Urgence hypertensive avec encéphalopathie hypertensive (rétinopathie sévère et atteinte rénale associées). Ce n'est pas le chiffre qui fait l'urgence, c'est la souffrance des organes. Les troubles diffus de la conscience sans déficit focal évoquent une encéphalopathie ; un déficit focal ferait chercher un AVC ou une hémorragie. Le diagnostic se retient après exclusion d'une autre explication, d'où le scanner. La distinction change tout : en cas d'AVC, on ne baisse généralement pas la tension aussi vite.",
+     "sources": [
+      {
+       "titre": "Urgences hypertensives",
+       "organisme": "Manuel MSD",
+       "annee": "février 2025",
+       "lien": "https://www.msdmanuals.com/fr/professional/cardiologie/hypertension-artérielle/urgences-hypertensives"
+      },
+      {
+       "titre": "ESC Council on hypertension position document on the management of hypertensive emergencies",
+       "organisme": "ESC",
+       "annee": "2019",
+       "lien": "https://www.eshonline.org/esh-content/uploads/2019/07/3.-ESC-Council-on-hypertension-position-document-on-the-management-of-hypertensive-emergencies.pdf"
+      },
+      {
+       "titre": "Guide clinique et thérapeutique : Hypertension artérielle essentielle de l'adulte",
+       "organisme": "MSF",
+       "annee": "date non relevée",
+       "lien": "https://medicalguidelines.msf.org/fr/viewport/CG/francais/hypertension-arterielle-essentielle-de-l-adulte-hta-18484733.html"
+      },
+      {
+       "titre": "Accident vasculaire cérébral ischémique",
+       "organisme": "Manuel MSD",
+       "annee": "juin 2025",
+       "lien": "https://www.msdmanuals.com/fr/professional/troubles-neurologiques/accident-vasculaire-cérébral/accident-vasculaire-cérébral-ischémique"
+      },
+      {
+       "titre": "Hémorragie intracérébrale",
+       "organisme": "Manuel MSD",
+       "annee": "juin 2025",
+       "lien": "https://www.msdmanuals.com/fr/professional/troubles-neurologiques/accident-vasculaire-cérébral/hémorragie-intracérébrale"
+      },
+      {
+       "titre": "Hémorragie sous-arachnoïdienne",
+       "organisme": "Manuel MSD",
+       "annee": "juin 2025",
+       "lien": "https://www.msdmanuals.com/fr/professional/troubles-neurologiques/accident-vasculaire-cérébral/hémorragie-sous-arachnoïdienne"
+      }
+     ],
+     "aides": [
+      "Le chiffre de tension est très élevé. Est-ce lui, ou ce qu'il provoque, qui fait l'urgence ?",
+      "Cherchez les organes qui souffrent : cerveau, œil, rein, cœur. Et demandez quand le traitement a été pris pour la dernière fois.",
+      "La confusion est diffuse, sans paralysie, et s'est installée en deux jours. Quel examen permet d'écarter un saignement avant d'agir sur la tension ?",
+      "Le diagnostic retenu est une encéphalopathie hypertensive, dans le cadre d'une urgence hypertensive. Le scanner n'explique pas le tableau par un saignement ou un infarctus ; l'œil et le rein souffrent aussi. La pression a dépassé ce que les vaisseaux du cerveau savent réguler : il faut la baisser vite, mais de façon contrôlée."
+     ]
+    }
+   },
+   "provenance": [
+    {
+     "champ": "donnees_personnelles.age",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "donnees_personnelles.sexe",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "donnees_personnelles.etat_civil",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "donnees_personnelles.profession",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "donnees_personnelles.nombre_enfants",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "donnees_personnelles.groupe_sanguin",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "motif",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "symptomes",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "antecedents_familiaux",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "antecedents_medicaux.allergies",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "antecedents_medicaux.maladies",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "antecedents_medicaux.chirurgies",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "antecedents_medicaux.obstetricaux",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "traitements_en_cours",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.qualite_eau",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.moustiquaire",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.animal_compagnie",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.voyages",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.activites_physiques",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "mode_de_vie.addictions",
+     "statut": "absent",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "constantes",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "examen_physique",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "examens_complementaires",
+     "statut": "present",
+     "auteur": null,
+     "source": null
+    },
+    {
+     "champ": "difficulte",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "examens_complementaires.0.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Urgences hypertensives, Manuel MSD ; Urgences hypertensives, ESC"
+    },
+    {
+     "champ": "examens_complementaires.1.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "examens_complementaires.2.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Urgences hypertensives, Manuel MSD ; Urgences hypertensives, ESC"
+    },
+    {
+     "champ": "examens_complementaires.3.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Urgences hypertensives, Manuel MSD ; Urgences hypertensives, ESC"
+    },
+    {
+     "champ": "examens_complementaires.4.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Urgences hypertensives, Manuel MSD ; Urgences hypertensives, ESC"
+    },
+    {
+     "champ": "examens_complementaires.5.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Urgences hypertensives, ESC"
+    },
+    {
+     "champ": "examens_complementaires.6.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Urgences hypertensives, Manuel MSD ; Urgences hypertensives, ESC"
+    },
+    {
+     "champ": "examens_complementaires.7.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "examens_complementaires.8.pertinence",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.diagnostic",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.differentiels",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.0.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Urgences hypertensives, Manuel MSD ; Hypertension artérielle, MSF"
+    },
+    {
+     "champ": "solution.indices_cles.0.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.1.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Urgences hypertensives, ESC ; Hypertension artérielle, MSF"
+    },
+    {
+     "champ": "solution.indices_cles.1.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.2.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "AVC ischémique, Manuel MSD ; Hémorragie intracérébrale, Manuel MSD ; Hémorragie sous-arachnoïdienne, Manuel MSD"
+    },
+    {
+     "champ": "solution.indices_cles.2.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.3.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Urgences hypertensives, Manuel MSD ; Urgences hypertensives, ESC"
+    },
+    {
+     "champ": "solution.indices_cles.3.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.4.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Hémorragie intracérébrale, Manuel MSD ; Hémorragie sous-arachnoïdienne, Manuel MSD"
+    },
+    {
+     "champ": "solution.indices_cles.4.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.5.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Urgences hypertensives, Manuel MSD ; Urgences hypertensives, ESC"
+    },
+    {
+     "champ": "solution.indices_cles.5.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.indices_cles.6.libelle",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Urgences hypertensives, ESC"
+    },
+    {
+     "champ": "solution.indices_cles.6.poids",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.signes_gravite",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Urgences hypertensives, Manuel MSD ; Hypertension artérielle, MSF"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.0",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Urgences hypertensives, ESC ; Hypertension artérielle, MSF"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.1",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Hypertension artérielle, MSF ; Urgences hypertensives, ESC"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.2",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Hypertension artérielle, MSF ; Urgences hypertensives, ESC"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.3",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Urgences hypertensives, ESC"
+    },
+    {
+     "champ": "solution.conduite_a_tenir.4",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.conduite_a_tenir.5",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Urgences hypertensives, ESC"
+    },
+    {
+     "champ": "solution.explication",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": "Urgences hypertensives, Manuel MSD ; Urgences hypertensives, ESC ; Hypertension artérielle, MSF"
+    },
+    {
+     "champ": "solution.aides",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    },
+    {
+     "champ": "solution.sources",
+     "statut": "ajoute",
+     "auteur": "Équipe pédagogique",
+     "source": null
+    }
+   ],
+   "champs_suspects": [],
+   "historique": [
+    {
+     "version": 1,
+     "date": "2026-12-15T10:00:00.000Z",
+     "auteur": "Équipe pédagogique",
+     "action": "creation",
+     "commentaire": "Cas fictif rédigé pour la démonstration."
+    },
+    {
+     "version": 2,
+     "date": "2026-12-22T09:35:00.000Z",
+     "auteur": "Équipe pédagogique",
+     "action": "correction",
+     "commentaire": "À trancher : rythme de baisse de la tension (MSF et ESC diffèrent) et hypodensités au scanner, que l'ESC décrit surtout en IRM."
+    }
+   ],
+   "conduites_leurres": [
+    "Ramener la tension à la normale dans la première heure.",
+    "Reprendre le traitement oral à domicile et revoir la patiente en consultation.",
+    "Baisser la tension sans faire de scanner cérébral.",
+    "Demander une épreuve d'effort pour évaluer le cœur."
+   ],
+   "synonymes_diagnostic": [
+    "Urgence hypertensive avec encéphalopathie hypertensive",
+    "Urgence hypertensive",
+    "Encéphalopathie hypertensive aiguë"
+   ]
+  }
+ ]
+}

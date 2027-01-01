@@ -258,6 +258,9 @@ export const CasDetail = CasResume.extend({
   provenance: z.array(Provenance),
   champs_suspects: z.array(ChampSuspect),
   historique: z.array(VersionCas),
+  // Absents de l'API simulée : l'éditeur ne les montre que s'ils sont fournis.
+  conduites_leurres: z.array(z.string()).optional(),
+  synonymes_diagnostic: z.array(z.string()).optional(),
 });
 export type CasDetail = z.infer<typeof CasDetail>;
 
@@ -288,6 +291,8 @@ export const CorrectionCas = z.object({
   provenance: z.array(Provenance),
   champs_suspects_traites: z.array(z.string()),
   commentaire: z.string().max(500).nullable(),
+  conduites_leurres: z.array(z.string().trim().min(2).max(500)).max(20).optional(),
+  synonymes_diagnostic: z.array(z.string().trim().min(2).max(200)).max(30).optional(),
 });
 export type CorrectionCas = z.infer<typeof CorrectionCas>;
 
@@ -402,6 +407,16 @@ export const ErreurTypique = z.enum([
 ]);
 export type ErreurTypique = z.infer<typeof ErreurTypique>;
 
+// Ce que les règles pondérées du module expert disent d'une hypothèse, preuves à l'appui.
+export const AnalyseHypothese = z.object({
+  hypothese: z.string(),
+  score: z.number(),
+  pour: z.array(z.object({ indice: z.string(), poids: z.number() })),
+  contre: z.array(z.object({ indice: z.string(), poids: z.number() })),
+  proposee: z.boolean(),
+});
+export type AnalyseHypothese = z.infer<typeof AnalyseHypothese>;
+
 export const Bilan = z.object({
   seance_id: z.string(),
   cas_code: z.string(),
@@ -428,6 +443,7 @@ export const Bilan = z.object({
   maitrises: z.array(
     z.object({ competence: Competence, avant: z.number().min(0).max(1), apres: z.number().min(0).max(1) }),
   ),
+  analyse: z.array(AnalyseHypothese).optional(), // Absente de l'API simulée.
 });
 export type Bilan = z.infer<typeof Bilan>;
 

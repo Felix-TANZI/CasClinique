@@ -71,6 +71,9 @@ function parametres<T extends z.ZodType>({ requete }: Contexte, schema: T): z.ou
   return lire(schema, Object.fromEntries([...requete.parametres].filter(([, valeur]) => valeur !== "")));
 }
 
+// La simulation ne montre ni les leurres ni les synonymes ; l'API réelle les envoie à l'expert, qui peut les corriger.
+const CasVisible = CasDetail.omit({ conduites_leurres: true, synonymes_diagnostic: true });
+
 /** Le schéma retire tout champ hors contrat, comme les leurres d'un cas. La copie protège l'état. */
 function rendre<T extends z.ZodType>(schema: T, donnees: z.input<T>, statut = 200): ReponseSimulee {
   const lecture = schema.safeParse(donnees);
@@ -80,7 +83,7 @@ function rendre<T extends z.ZodType>(schema: T, donnees: z.input<T>, statut = 20
 
 function exporter(c: Contexte, utilisateur: Utilisateur): ReponseSimulee {
   const { format } = parametres(c, FormatExport);
-  const cas = z.array(CasDetail).parse(filtrerCas(c.etat, utilisateur, parametres(c, FiltreCas)));
+  const cas = z.array(CasVisible).parse(filtrerCas(c.etat, utilisateur, parametres(c, FiltreCas)));
   const nom = `cas-cliniques-${dateIso(c.etat).slice(0, 10)}.${format}`;
   journaliser(c.etat, { acteur: utilisateur.identifiant, role: utilisateur.role, action: "export", cible: `${format}, ${cas.length} cas`, resultat: "succes" });
   return {
@@ -117,9 +120,9 @@ const ROUTES: readonly Route[] = [
   route("POST", "/users", ADMIN, async (c, u) => rendre(Utilisateur, await ajouterUtilisateur(c.etat, u, corps(c, SaisieUtilisateur)), 201)),
   route("PATCH", "/users/{id}", ADMIN, (c, u) => rendre(Utilisateur, modifierUtilisateur(c.etat, u, c.id, corps(c, ModificationUtilisateur)))),
   route("GET", "/cases", LECTEURS, (c, u) => rendre(PageCas, listerCas(c.etat, u, parametres(c, FiltreCas)))),
-  route("GET", "/cases/{id}", LECTEURS, (c, u) => rendre(CasDetail, trouverCas(c.etat, u, c.id))),
-  route("PATCH", "/cases/{id}", EXPERT, (c, u) => rendre(CasDetail, corrigerCas(c.etat, u, c.id, corps(c, CorrectionCas)))),
-  route("POST", "/cases/{id}/validation", EXPERT, (c, u) => rendre(CasDetail, deciderCas(c.etat, u, c.id, corps(c, DecisionCas)))),
+  route("GET", "/cases/{id}", LECTEURS, (c, u) => rendre(CasVisible, trouverCas(c.etat, u, c.id))),
+  route("PATCH", "/cases/{id}", EXPERT, (c, u) => rendre(CasVisible, corrigerCas(c.etat, u, c.id, corps(c, CorrectionCas)))),
+  route("POST", "/cases/{id}/validation", EXPERT, (c, u) => rendre(CasVisible, deciderCas(c.etat, u, c.id, corps(c, DecisionCas)))),
   route("POST", "/cases/{id}/issues", EXPERT, (c, u) => rendre(Incoherence, signaler(c.etat, u, c.id, corps(c, SaisieIncoherence)), 201)),
   route("GET", "/issues", LECTEURS, (c, u) => rendre(z.array(Incoherence), listerIncoherences(c.etat, u))),
   route("GET", "/exports", LECTEURS, exporter),

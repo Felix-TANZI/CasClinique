@@ -20,8 +20,8 @@ describe.each(CAS_INITIAUX.map((cas) => [cas.code, cas] as const))("%s", (_code,
   const hypotheses = [solution.diagnostic, ...solution.differentiels];
 
   it("respecte le contrat", () => {
-    const { conduites_leurres, synonymes_diagnostic, ...detail } = cas;
-    expect(CasDetail.parse(cas)).toEqual(detail);
+    const { conduites_leurres, synonymes_diagnostic } = cas;
+    expect(CasDetail.parse(cas)).toEqual(cas);
     expect(cas.fictif).toBe(true);
     expect(conduites_leurres.length).toBeGreaterThanOrEqual(3);
     expect(synonymes_diagnostic.length).toBeGreaterThan(0);

@@ -131,7 +131,7 @@ export const NonDisponible = () => <span className="text-encre-2 italic">Non dis
 // Tableau commun : en-têtes fixes et défilement horizontal interne.
 export function Tableau({ legende, colonnes, children }: { legende: string; colonnes: ReactNode[]; children: ReactNode }) {
   return (
-    <div className="overflow-x-auto" tabIndex={0} role="region" aria-label={legende}>
+    <div className="relative overflow-x-auto" tabIndex={0} role="region" aria-label={legende}>
       <table className="w-full border-collapse text-left [&_td]:border-t [&_td]:border-filet [&_td]:px-3 [&_td]:py-1.5 [&_tbody_tr:hover]:bg-fond">
         <caption className="sr-only">{legende}</caption>
         <thead className="text-petit text-encre-2">
