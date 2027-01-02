@@ -129,17 +129,19 @@ test("TF02 : deux extractions identiques ne créent aucun doublon", async ({ pag
     await lancer.click();
     await expect(page.getByRole("button", { name: "Extraction en cours" })).toBeDisabled();
     await expect(lancer).toBeEnabled({ timeout: 15_000 });
-    const liste = (await (await page.request.get("/api/extractions")).json()) as { lancee_le: string; consultations_lues: number; cas_crees: number; doublons_ignores: number }[];
+    const liste = (await (await page.request.get("/api/extractions")).json()) as { lancee_le: string; consultations_lues: number; cas_crees: number; doublons_ignores: number; erreurs: { code: string }[] }[];
     return liste.sort((a, b) => b.lancee_le.localeCompare(a.lancee_le))[0]!;
   };
   await extraire();
   const avant = await total();
   const seconde = await extraire();
   expect(seconde.cas_crees).toBe(0);
-  expect(seconde.doublons_ignores).toBe(seconde.consultations_lues);
+  // La base fictive du backend contient une consultation d'une spécialité non déclarée, refusée à chaque fois.
+  expect(seconde.erreurs.filter((e) => e.code !== "specialite_inconnue")).toEqual([]);
+  expect(seconde.doublons_ignores + seconde.erreurs.length).toBe(seconde.consultations_lues);
   expect(await total()).toBe(avant);
 
-  await expect(page.getByText("Réussie").filter({ visible: true }).first()).toBeVisible();
+  await expect(page.getByText(seconde.erreurs.length ? "Partielle" : "Réussie").filter({ visible: true }).first()).toBeVisible();
   await expect(page.getByText("Extraction terminée, 0 cas créé").first()).toBeVisible();
   await controler(page, "extractions");
 });

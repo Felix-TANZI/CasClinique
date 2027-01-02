@@ -1,7 +1,7 @@
 "use client";
 
 import type { ReactNode } from "react";
-import { Champ, Panneau, Selecteur } from "@/composants/ui";
+import { Champ, Panneau, Selecteur, ZoneTexte } from "@/composants/ui";
 import { Pertinence, type Difficulte, type Specialite } from "@/contrats";
 import { DIFFICULTES } from "@/lib/libelles";
 import { changerPertinence } from "./brouillon";
@@ -67,6 +67,14 @@ function Classement({ specialite }: { specialite?: Specialite }) {
   );
 }
 
+// Réglages du STI hors du dossier : une valeur par ligne.
+function ListeLibre({ cle, libelle, aide }: { cle: "conduites_leurres" | "synonymes_diagnostic"; libelle: string; aide: string }) {
+  const { brouillon, changer } = useEditeur();
+  const valeur = brouillon[cle];
+  if (valeur === null) return null;
+  return <ZoneTexte libelle={libelle} aide={aide} rows={3} value={valeur} data-chemin={cle} onChange={(e) => changer((b) => ({ ...b, [cle]: e.target.value }))} />;
+}
+
 const Corps = ({ children }: { children: ReactNode }) => <div className="flex flex-col gap-3">{children}</div>;
 
 // Listes placées seules dans leur panneau : le bouton d'ajout va dans l'en-tête.
@@ -122,6 +130,7 @@ function contenu(section: Section, specialite?: Specialite): ReactNode {
         <Corps>
           <Classement specialite={specialite} />
           <ChampCas chemin="solution.diagnostic" libelle="Diagnostic retenu" />
+          <ListeLibre cle="synonymes_diagnostic" libelle="Autres noms acceptés du diagnostic" aide="Un par ligne. Ils comptent comme une bonne réponse." />
           <Lignes liste="solution.differentiels" titre />
           <div>
             <SousTitre action={<BoutonAjouter liste="solution.indices_cles" />}>Indices clés et poids</SousTitre>
@@ -133,6 +142,7 @@ function contenu(section: Section, specialite?: Specialite): ReactNode {
       return (
         <Corps>
           <Lignes liste="solution.conduite_a_tenir" titre />
+          <ListeLibre cle="conduites_leurres" libelle="Mauvaises conduites proposées" aide="Une par ligne. Elles sont mélangées aux bonnes dans le choix de l’apprenant." />
           <Lignes liste="solution.signes_gravite" titre />
         </Corps>
       );

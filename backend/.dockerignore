@@ -1,0 +1,6 @@
+# Tout est exclu, sauf ce que l'image utilise : ni secret, ni base locale, ni certificat.
+*
+!app
+!donnees
+!requirements.txt
+**/__pycache__

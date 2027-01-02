@@ -4,7 +4,12 @@ Application web d'entraînement au diagnostic médical. L'apprenant interroge un
 
 Les cas fournis sont fictifs et servent uniquement à la formation.
 
-Ce dépôt contient le frontend (Next.js, React, TypeScript) et une API simulée côté serveur. La vraie API FastAPI pourra la remplacer sans modifier les écrans.
+Ce dépôt contient :
+
+- `frontend/` : les écrans (Next.js, React, TypeScript) et une API simulée pour travailler sans backend ;
+- `backend/` : la vraie API (FastAPI), le système tuteur intelligent et le canal d'extraction. Voir [backend/README.md](backend/README.md) et [backend/CANAL.md](backend/CANAL.md).
+
+COMPUCLINIC est remplacé pour l'instant par une base fictive.
 
 ## Installation
 
@@ -77,11 +82,17 @@ L'application répond sur http://localhost:3210, depuis cette machine seulement.
 
 Avec la simulation, lancez une seule instance : chaque instance aurait ses propres données.
 
-## Passer à la vraie API
+## Utiliser la vraie API
 
-1. Mettez `API_MODE=distante` et l'adresse de FastAPI dans `API_URL`. Depuis Docker, `localhost` désigne le conteneur : utilisez `http://host.docker.internal:8000` avec Docker Desktop, ou le nom du service.
-2. FastAPI doit respecter les schémas de `frontend/src/contrats/index.ts` et vérifier elle-même les droits à chaque requête.
-3. Redémarrez, puis relancez `npm run test:e2e`.
+1. Installez et configurez le backend avec [backend/README.md](backend/README.md).
+2. Dans `frontend/.env.local`, mettez `API_MODE=distante` et l'adresse de FastAPI dans `API_URL`. Depuis Docker, `localhost` désigne le conteneur : utilisez `http://host.docker.internal:8000` avec Docker Desktop, ou le nom du service.
+3. Redémarrez l'interface.
+
+Sous Windows, une fois l'installation faite, `demarrer.cmd` lance l'API, le canal, l'agent et l'interface, puis ouvre le navigateur.
+
+Le mot de passe des comptes de démonstration est alors `MOT_DE_PASSE_DEMO`, dans `backend/.env`. Pour lancer `npm run test:e2e` sur la vraie API, donnez la même valeur à `SIMULATION_MOT_DE_PASSE` et utilisez une base d'essai : les parcours modifient les données.
+
+Les échanges suivent les schémas de `frontend/src/contrats/index.ts`. FastAPI vérifie elle-même les droits à chaque requête.
 
 Le navigateur ne contacte jamais FastAPI : il appelle `/api`, et le serveur Next.js ajoute le jeton.
 
