@@ -1,0 +1,65 @@
+# Les valeurs viennent de l'environnement ou du fichier .env voisin. Compose s'arrête s'il en manque une.
+services:
+  bdd:
+    image: postgres:17
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: casclinique
+      POSTGRES_DB: casclinique
+      POSTGRES_PASSWORD: ${BDD_MOT_DE_PASSE:?à définir dans .env}
+    volumes:
+      - donnees_bdd:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "casclinique", "-d", "casclinique"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  api:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      bdd:
+        condition: service_healthy
+    environment:
+      # Le mot de passe est placé dans une URL : lettres et chiffres seulement.
+      DATABASE_URL: postgresql+psycopg://casclinique:${BDD_MOT_DE_PASSE:?à définir dans .env}@bdd:5432/casclinique
+      JWT_SECRET: ${JWT_SECRET:?à définir dans .env}
+      MOT_DE_PASSE_DEMO: ${MOT_DE_PASSE_DEMO:?à définir dans .env}
+    ports:
+      # Joignable depuis cette machine seulement : le navigateur passe par le frontend.
+      - "127.0.0.1:8000:8000"
+    security_opt:
+      - no-new-privileges:true
+
+  # Démarré seulement avec --profile canal : il lui faut des certificats (voir CANAL.md).
+  canal:
+    profiles: ["canal"]
+    build: .
+    command: ["python", "-m", "app.lancer_canal"]
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_healthy  # L'API crée les tables.
+    environment:
+      DATABASE_URL: postgresql+psycopg://casclinique:${BDD_MOT_DE_PASSE:?à définir dans .env}@bdd:5432/casclinique
+      CANAL_SECRET: ${CANAL_SECRET:-}
+      CANAL_HOTE: 0.0.0.0
+    volumes:
+      # Trois fichiers seulement : ni la clé de l'autorité, ni celle de l'agent.
+      - ./certificats/canal.crt:/srv/certificats/canal.crt:ro
+      - ./certificats/canal.key:/srv/certificats/canal.key:ro
+      - ./certificats/autorite.crt:/srv/certificats/autorite.crt:ro
+    ports:
+      - "8443:8443"
+    healthcheck:
+      # Remplace celui de l'image, qui interroge l'API. Vérifie seulement que le port répond.
+      test: ["CMD", "python", "-c", "import socket; socket.create_connection(('127.0.0.1', 8443), 3).close()"]
+      interval: 30s
+      timeout: 5s
+      start_period: 15s
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  donnees_bdd:

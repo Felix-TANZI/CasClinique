@@ -15,8 +15,8 @@ export const SECTIONS: Record<Section, { libelle: string; racines: string[] }> =
   constantes: { libelle: RUBRIQUES.constantes, racines: ["constantes"] },
   examen_physique: { libelle: RUBRIQUES.examen_physique, racines: ["examen_physique"] },
   examens_complementaires: { libelle: RUBRIQUES.examens_complementaires, racines: ["examens_complementaires"] },
-  diagnostic: { libelle: "Diagnostic et indices clés", racines: ["solution.diagnostic", "solution.differentiels", "solution.indices_cles", "pathologie", "difficulte"] },
-  conduite: { libelle: "Conduite et gravité", racines: ["solution.conduite_a_tenir", "solution.signes_gravite"] },
+  diagnostic: { libelle: "Diagnostic et indices clés", racines: ["solution.diagnostic", "solution.differentiels", "solution.indices_cles", "pathologie", "difficulte", "synonymes_diagnostic"] },
+  conduite: { libelle: "Conduite et gravité", racines: ["solution.conduite_a_tenir", "solution.signes_gravite", "conduites_leurres"] },
   explication: { libelle: "Explication et sources", racines: ["solution.explication", "solution.sources"] },
   aides: { libelle: "Indices progressifs", racines: ["solution.aides"] },
 };

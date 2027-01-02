@@ -10,10 +10,13 @@ export type Brouillon = {
   contenu: ContenuCas;
   provenance: Trace[];
   traites: string[];
+  // Une valeur par ligne ; null si l'API ne les fournit pas.
+  conduites_leurres: string | null;
+  synonymes_diagnostic: string | null;
 };
 export type Erreurs = Record<string, string>;
 
-const HORS_CONTENU = ["pathologie", "difficulte"];
+const HORS_CONTENU = ["pathologie", "difficulte", "conduites_leurres", "synonymes_diagnostic"];
 const SANS_SOURCE = ["solution.sources", "solution.aides", ...HORS_CONTENU];
 export const sansSource = (champ: string) => champ.endsWith(".poids") || SANS_SOURCE.some((r) => sous(champ, r));
 
@@ -41,7 +44,11 @@ export const ouvrir = (cas: CasDetail): Brouillon => ({
   contenu: aligner(cas.contenu),
   provenance: cas.provenance,
   traites: [],
+  conduites_leurres: cas.conduites_leurres?.join("\n") ?? null,
+  synonymes_diagnostic: cas.synonymes_diagnostic?.join("\n") ?? null,
 });
+
+const parLigne = (texte: string) => texte.split("\n").map((l) => l.trim()).filter(Boolean);
 
 type Poids = ContenuCas["solution"]["indices_cles"][number]["poids"];
 const surPoids = (contenu: ContenuCas, changer: (poids: Poids) => Poids): ContenuCas => ({
@@ -181,6 +188,8 @@ export function versCorrection(b: Brouillon, version: number, commentaire: strin
     provenance,
     champs_suspects_traites: b.traites,
     commentaire: commentaire.trim() || null,
+    ...(b.conduites_leurres !== null && { conduites_leurres: parLigne(b.conduites_leurres) }),
+    ...(b.synonymes_diagnostic !== null && { synonymes_diagnostic: parLigne(b.synonymes_diagnostic) }),
   };
 }
 
@@ -194,7 +203,7 @@ const egal = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b)
 export function sectionsModifiees(b: Brouillon, origine: Brouillon): Section[] {
   return ORDRE.filter((s) => {
     const { racines } = SECTIONS[s];
-    const valeurs = (x: Brouillon) => racines.map((r) => (r === "pathologie" ? x.pathologie : r === "difficulte" ? x.difficulte : lire(x.contenu, r)));
+    const valeurs = (x: Brouillon) => racines.map((r) => (HORS_CONTENU.includes(r) ? x[r as "pathologie"] : lire(x.contenu, r)));
     return !egal(valeurs(b), valeurs(origine)) || !egal(ajouts(b, racines), ajouts(origine, racines));
   });
 }

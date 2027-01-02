@@ -16,6 +16,14 @@ describe("brouillon d'un cas", () => {
     expect(correction.provenance).toEqual(cas.provenance);
   });
 
+  it("n'envoie leurres et synonymes que si l'API les fournit", () => {
+    expect(versCorrection(depart, 1, "")).not.toHaveProperty("conduites_leurres");
+    const fourni = ouvrir({ ...cas, conduites_leurres: ["Attendre"], synonymes_diagnostic: [] });
+    const b = { ...fourni, conduites_leurres: "Attendre\n\n  Ne rien faire  " };
+    expect(estModifie(b, fourni)).toBe(true);
+    expect(versCorrection(b, 1, "")).toMatchObject({ conduites_leurres: ["Attendre", "Ne rien faire"], synonymes_diagnostic: [] });
+  });
+
   it("garde les poids après renommage, même par un nom déjà pris en cours de frappe", () => {
     const b = saisir(saisir(depart, "solution.differentiels.1", "Hypothèse A"), "solution.differentiels.1", "Hypothèse A2");
     expect(poids(b).map((p) => p.map((x) => x.valeur))).toEqual(poids(depart).map((p) => p.map((x) => x.valeur)));

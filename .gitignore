@@ -8,6 +8,8 @@ docs/
 # Un seul fichier de présentation est publié
 *.md
 !/README.md
+!/backend/README.md
+!/backend/CANAL.md
 
 # Dépendances et fichiers générés
 node_modules/
@@ -26,6 +28,7 @@ next-env.d.ts
 .env
 .env.*
 !.env.example
+!.env.agent.example
 *.pem
 *.key
 *.crt

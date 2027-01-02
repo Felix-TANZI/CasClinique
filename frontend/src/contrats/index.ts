@@ -258,6 +258,9 @@ export const CasDetail = CasResume.extend({
   provenance: z.array(Provenance),
   champs_suspects: z.array(ChampSuspect),
   historique: z.array(VersionCas),
+  // Absents de l'API simulée : l'éditeur ne les montre que s'ils sont fournis.
+  conduites_leurres: z.array(z.string()).optional(),
+  synonymes_diagnostic: z.array(z.string()).optional(),
 });
 export type CasDetail = z.infer<typeof CasDetail>;
 
@@ -289,6 +292,8 @@ export const CorrectionCas = z.object({
   provenance: z.array(Provenance),
   champs_suspects_traites: z.array(z.string()),
   commentaire: z.string().max(500).nullable(),
+  conduites_leurres: z.array(z.string()).max(20).optional(),
+  synonymes_diagnostic: z.array(z.string()).max(30).optional(),
 });
 export type CorrectionCas = z.infer<typeof CorrectionCas>;
 

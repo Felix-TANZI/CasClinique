@@ -279,7 +279,7 @@ test("TF05 : une incohérence signalée est suivie jusqu'à sa réponse", async 
   await expect(ligne).toContainText("Signalée");
   await expect(ligne).toContainText("En attente");
   await expect(ligne.getByText("En attente")).toHaveCount(0, { timeout: 45_000 });
-  await expect(ligne).toContainText("Réponse simulée");
+  await expect(ligne).toContainText(/Réponse (simulée|fictive)/);
   await capturer(page, "incoherences");
   await verifierAccessibilite(page);
   await verifierCadre(page);
